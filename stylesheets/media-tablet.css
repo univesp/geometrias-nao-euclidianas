@@ -1,0 +1,163 @@
+@media (min-width: 768px) and (max-width: 992px) {
+    .tablet-hide {
+        display: none !important;
+    }
+
+
+
+    /* Parte 1 - Apresentação */
+
+    .muito-provavelmente-paragrafo {
+        display: flex;
+        flex-direction: row;
+        gap: 20px;
+    }
+
+    .parte-1-apresentacao .container-1  p {
+        max-width: 100%;
+    }
+
+    .retrato-euclides {
+        max-width: calc(22vw); 
+
+      }
+
+    /* Parte 2 - Contexto Histórico */
+    /* Para saber */
+        .parte-2-contexto .para-saber {
+            max-width: 80%;
+            padding: 3% 6% 3% 6%;
+        }
+
+    /* Parte 2 - Parte 2 - Postulados */
+    .parte-2-parte-2-postulados {
+        padding: 0 7% 4% 7%;
+      }
+
+    .parte-2-parte-2-postulados .texto-postulados {
+        max-width: 130vh;
+    }
+
+    .parte-2-parte-2-postulados .container-geral-postulados .parte-central .gif-postulado {
+        max-width: 130vh;
+    }
+
+    /* Parte 2 - Parte 3 - Negações */
+
+    /* Parte 2 - Parte 4 - Resultados */
+    
+    .container-botoes-resultados button {
+        padding: 5% 2vw 5% 2vw;
+        height: 22vh;
+    }
+
+    
+
+    .container-textos-resultados {
+        width: 90vw;
+      }
+      
+      .container-botoes-resultados, 
+      .container-textos-resultados {
+        height: 66vh;
+      }
+      
+      .box-1, .box-2, .box-3 {
+        height: 22vh;
+      }
+      
+      #caixa-texto-unica-paralela,
+      #caixa-texto-duas-paralelas,
+      #caixa-texto-nenhuma-paralela {
+        height: 22vh;
+
+      }
+
+
+         /* Parte 2 - Parte 5 - Final */
+    .parte-2-parte-5-final .graficos-curvatura {
+      max-width: 90%;
+    }
+
+
+
+        /* Tabela Pontos Hiperbólico */
+
+  .container-pontos-hiperbolico {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    background-color: var(--preto);
+    min-height: 400px;
+    border-top-left-radius: 11rem;
+    border-bottom-left-radius: 2rem;
+}
+
+.image-wrapper {
+    position: relative;
+    overflow: hidden; 
+    width: 320px;
+    height: 320px;
+}
+
+.image-wrapper img {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    max-width: 205%;
+    object-fit: cover;
+}
+
+
+.container-pontos-hiperbolico .container-texto-pontos {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    padding: 2rem;
+    color: #fff;
+    background-color: var(--preto);
+}
+
+/* Charada */
+
+.botao-charada,
+.container-charada {
+  max-width: 75vw;
+}
+
+.container-charada .container-1a p:nth-child(3) {
+  max-width: 100%;
+}
+
+.container-charada .container-1 img {
+  max-width: 40%; 
+}
+
+.container-charada p:last-of-type {
+  margin-top: 1rem;
+}
+
+.parte-3-parte-2-eliptica .se-houvesse-pensado {
+  max-width: 90%;
+}
+
+  /* Parte 3 - Geometrias Não Euclidianas - Parte 2 - Geometria Elíptica */
+    /* Tabela Pontos Elíptica */
+  .container-pontos-eliptica {
+    height: 430px;
+}
+
+.container-pontos-eliptica .image-wrapper {
+    width: 430px;
+    height: 430px;
+}
+
+.container-pontos-eliptica .image-wrapper img {
+    width: 110%;
+}
+
+
+
+}

@@ -1,0 +1,1806 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%; 
+  display: flex;
+  flex-direction: column; 
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1em;
+}
+
+:root {
+  font-size: 100%;
+}
+
+@media (min-width: 993px) {
+  .desktop-hide {
+    display: none;
+  }
+}
+
+/* Header */
+nav .nav-link,
+.dropdown-menu,
+nav .logo img {
+  background-color: var(--creme);
+}
+
+/* Divisão Formas */
+#divisao-formas {
+  width: 80px;
+  height: auto;
+  margin: 0;
+}
+
+button:focus {
+  outline: none;
+}
+
+/* Alteração Textos */
+.bold {
+  font-weight: bold;
+}
+
+.italic {
+  font-style: italic;
+}
+
+.underline {
+  text-decoration: underline;
+}
+
+p,
+h4,
+h5,
+ul,
+li {
+  margin: 0;
+  padding: 0;
+}
+
+p {
+  font-weight: 300;
+  color: var(--preto)
+}
+
+.creme {
+  color: var(--creme);
+}
+
+.azul-claro {
+  color: var(--azul-claro);
+}
+
+.preto {
+  color: var(--preto);
+}
+
+.azul {
+  color: var(--azul);
+}
+
+.highlight-creme.active-highlight {
+  background-color: var(--creme);
+}
+
+.highlight-azul.active-highlight {
+  background-color: var(--azul);
+}
+
+.highlight-creme-2.active-highlight {
+  background-color: #FDDDC2;
+}
+
+.highlight-preto.active-highlight {
+  background-color: var(--preto);
+}
+
+.highlight-azul,
+.highlight-creme,
+.highlight-creme-2,
+.highlight-preto
+ {
+  position: relative;
+  overflow: hidden;
+  background-color: transparent; 
+  transition: background-color 2.5s ease;
+}
+
+
+
+
+
+/* Divisão Ziguezague */
+.divisao-zigue-1 {
+  width: 40vh;
+}
+
+/* Cores */
+:root {
+  --preto: #3C3C3C;
+  --creme: #FFF7EC;
+  --marrom: #B49B87;
+  --azul: #808C9E;
+  --azul-claro: #F3F9FC;
+  --cinza-escuro: #838383;
+  --cinza-claro: #D9D9D9;
+}
+
+:root h2 {
+  margin: 0;
+}
+
+/* Título */
+.titulo {
+  width: 100%;
+  overflow: hidden; 
+}
+
+.titulo img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+/* Banner */
+.banner {
+  width: 100%; 
+  overflow: hidden; 
+}
+
+.banner img {
+  height: 100%;
+  width: auto; 
+  min-width: 100%; 
+  object-fit: cover; 
+  object-position: left;
+}
+
+/* Figures */
+figure {
+  display: inline-block;
+  margin: 0; 
+}
+
+figcaption {
+  padding: 0;
+  font-size: 0.8em; 
+  color: #333;
+  text-align: center;
+}
+
+/* Rotate Icons */
+.rotate {
+  transform: rotate(180deg);
+  transition: transform 0.3s ease;
+}
+
+.rotate-horizontal {
+  transform: rotate(90deg);
+  transition: transform 0.3s ease;
+}
+
+/* Menu */
+.nav-menu {
+  display: flex;              
+  justify-content: space-around;
+  align-items: stretch;
+  width: 100%;                        
+  opacity: 88%;     
+  position: relative;
+  transition: top 0.3s ease; 
+  height: auto;
+  box-shadow: rgba(0, 0, 0, 0.1) 0px 1px 2px 0px;
+}
+
+.fixed {
+  z-index: 1000;
+  position: fixed;
+  top: 0;
+  left: 0;
+}
+
+.nav-menu .nav-item {
+  height: auto;
+  flex: 1;                     
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;            
+  transition: background-color 0.2s ease, color 0.2s ease; 
+  color: white;    
+  text-align: center;         
+  text-decoration: none;      
+  padding: 0.4rem;      
+  display: block;   
+  background-color: var(--cinza-escuro);      
+}
+
+.nav-menu .nav-item.active {
+  background-color: #808C9E;
+}
+
+.nav-item:hover {
+  text-decoration: none;
+  color: white;   
+  background-color: var(--preto);  
+}
+
+/* Parte 1 - Apresentação */
+.parte-1-apresentacao {
+  background-color: #FFF7EC;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 4% 10% 4% 10%;
+  gap: 1.2rem;
+}
+
+.parte-1-apresentacao .container-geral {
+  background-color: #FFF7EC;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+
+}
+
+/* Parte 1 - Lado Esquerdo */
+.parte-1-apresentacao .container-1 {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.parte-1-apresentacao .container-1 p {
+  margin-bottom: 0;
+  max-width: 80%;
+  color: var(--preto);
+}
+
+.titulo-parte-1 {
+  display: flex;
+  flex-direction: row;
+  align-items: start;
+  margin-bottom: 4%;
+}
+
+.titulo-parte-1 img {
+  height: 2.3em; 
+  width: auto;
+  margin-left: 8px; 
+}
+
+.parte-1-apresentacao .container-1 h2 {
+  font-weight: 900;
+  color: var(--preto);
+}
+
+.parte-1-apresentacao .container-1 h4{
+  font-weight: bold;
+  color: var(--marrom);
+}
+
+.parte-1-apresentacao .container-1 .ilustra-geometrias {
+  width: 80%;
+  height: auto;
+  border-radius: 20px;
+}
+
+/* Parte 1 - Lado Direito */
+.retrato-euclides {
+  max-width: calc(20vw);
+  height: auto; 
+  align-self: flex-start;
+  border-radius: 1rem;
+}
+
+@media (min-width: 993px) and (max-width: 1250px) {
+  .retrato-euclides {
+    max-width: calc(25vw); 
+  }
+}
+
+.parte-1-apresentacao .container-paragrafo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+
+
+
+/* Parte 1 - Apresentação - Parte 2 */
+.parte-1-apresentacao-parte-2 {
+  background-color: var(--azul);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 45px;
+  padding: 4% 10% 1% 10%;
+  text-align: center;
+}
+
+.parte-1-apresentacao-parte-2 p {
+  color: var(--creme);
+  font-weight: 200;
+  margin-bottom: 0.7rem;
+}
+
+.parte-1-apresentacao-parte-2 figcaption {
+  color: var(--creme);
+  font-weight: 200;
+  margin-top: 2px;
+}
+
+
+
+
+
+.parte-1-apresentacao-parte-2 .grafico-1 img,
+.parte-1-apresentacao-parte-2 .grafico-2 img  {
+  width: 70%;
+  height: auto;
+  border-radius: 1rem;
+}
+
+.parte-1-apresentacao-parte-2 .container-curioso {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 28px;
+}
+
+.parte-1-apresentacao-parte-2 .container-curioso img {
+  width: 16%;
+  height: auto;
+}
+
+.parte-1-apresentacao-parte-2 .container-curioso .curioso {
+  padding: 3%;
+  border-radius: 1rem;
+  background-image: url('../assets/Parte%201/Parte%201%20-%20Parte%202/textura.jpg'); 
+  background-size: cover; 
+  background-position: center;
+  background-repeat: no-repeat; 
+  box-shadow: 0 5px 0 var(--preto);
+}
+
+.parte-1-apresentacao-parte-2 .container-curioso .curioso p {
+  font-weight: normal;
+  margin-bottom: 0;
+  color: var(--preto);
+}
+
+
+.parte-1-apresentacao-parte-2 .container-final {
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+  justify-content: center;
+  align-items: center;
+}
+
+.parte-1-apresentacao-parte-2 .container-final img {
+  width: 10%;
+  height: auto;
+}
+
+.parte-1-apresentacao-parte-2 .container-final h3 {
+  font-family: 'Inter';
+
+  margin-bottom: 0;
+  white-space: pre-line;
+  line-height: 1.2;
+}
+
+.banner-historia {
+  position: relative;
+
+}
+
+.blue-triangle {
+  position: absolute;
+  top: 0;
+  left: 50%; 
+  transform: translate(-50%, 0); 
+  width: 0;
+  height: 0;
+  border-left: 2.5rem solid transparent;
+  border-right: 2.5rem solid transparent; 
+  border-top: 2rem solid var(--azul); 
+  z-index: 1; 
+}
+
+
+
+/* Parte 2 - Contexto Histórico */
+.parte-2-contexto {
+  background-color: var(--marrom);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 8% 8% 1% 8%;
+  gap: 2rem;  
+}
+
+.parte-2-contexto .paragrafo-contexto-creme {
+  color: var(--creme);
+  font-weight: 300;
+}
+
+.parte-2-contexto .container-cima {
+  display: flex;
+  flex-direction: row;
+  gap: 2%;
+}
+
+.parte-2-contexto .container-cima .container-1,
+.parte-2-contexto .container-cima .container-2 {
+  flex: 1;
+}
+
+.titulo-parte-2 {
+  align-self: flex-start;
+  display: flex;
+  flex-direction: row;
+  align-items: start;
+}
+
+.titulo-parte-2 img {
+  height: 2.3em; 
+  width: auto;
+  margin-left: 8px; 
+}
+
+.parte-2-contexto .titulo-parte-2 h2 {
+  font-weight: 900;
+  color: var(--creme);
+}
+
+.parte-2-contexto .container-cima p {
+  margin-bottom: 20px;
+}
+
+.parte-2-contexto .container-texto-livro {
+  display: flex;
+  flex-direction: row;
+  align-items: start;
+  margin-bottom: 2%;
+}
+
+.parte-2-contexto .container-texto-livro p {
+  margin-bottom: 0;
+}
+
+
+.parte-2-contexto .container-texto-livro .capa-livro {
+  max-width: 100%;
+  height: auto;
+}
+
+.parte-2-contexto .container-texto-livro figure {
+  width: 110%;
+  align-self: flex-start;
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+  margin: 0; 
+  padding: 0; 
+}
+
+.parte-2-contexto .container-texto-livro figcaption {
+  margin-top: 4px;
+  font-size: 0.8em; 
+  text-align: center;
+  white-space: nowrap; 
+}
+
+.parte-2-contexto .container-texto-livro .container-os-elementos {
+  background-image: url('../assets/Parte%201/Parte%201%20-%20Parte%202/textura.jpg');
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--creme);
+  padding: 5% 5% 5% 10%;
+  gap: 15px;
+}
+
+.parte-2-contexto .container-texto-livro .container-os-elementos p:nth-child(2) {
+  color: var(--azul);
+  position: relative;
+}
+
+.parte-2-contexto .container-texto-livro .container-texto {
+  padding-top: 5%; 
+}
+
+.container-texto-livro .nesse-livro-container {
+  margin-top: 5%;
+  margin-left: 10%;
+  color: var(--creme);
+}
+
+.parte-2-contexto figcaption {
+  color: var(--creme);
+  font-weight: 200;
+  margin-top: 2px;
+}
+
+.retrato-euclides-2 {
+  width: 100%;
+}
+
+.parte-2-contexto .figure-retrato-euclides-2 {
+  max-width: 30%; 
+  height: auto; 
+  align-self: flex-start;
+}
+
+
+/* Para saber */
+.para-saber {
+  max-width: 62%;
+  height: auto;
+  padding: 3% 4% 3% 4%;
+  background-color: var(--azul);
+  color: var(--creme);
+  border-top-left-radius: 4rem; 
+  border-top-right-radius: 4rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5em;
+  box-shadow: 0 5px 0 var(--preto);
+}
+
+.para-saber p {
+  text-align: center;
+}
+
+
+.parte-2-contexto .para-saber .container-cima ul {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: start;
+  gap: 3em; 
+  padding: 0;
+  list-style-type: none;
+}
+
+.parte-2-contexto .para-saber .container-cima ul li:nth-child(3) {
+margin-left: 3%;
+}
+
+
+.parte-2-contexto .para-saber .vertical-divider {
+  border-left: 1.2px solid var(--marrom);
+  height: 50px; 
+}
+
+.parte-2-contexto .em-especial {
+  max-width: 80%;
+  font-weight: 300;
+  margin-top: 20px;
+}
+
+.parte-2-contexto h5 {
+  text-align: center;
+}
+
+/* Correções da Parte 2 - Contexto Histórico */
+@media (min-width: 1200px) {
+  .special-hide-1,
+  .special-hide-4 {
+    display: none;
+    
+  }
+}
+
+/* Parte 2 - Parte 2 - Postulados */
+.parte-2-parte-2-postulados {
+  background-image: url('../assets/Parte\ 2/textura-2.jpg'); 
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 0 8% 4% 8%;
+  gap: 2rem; 
+}
+
+.parte-2-parte-2-postulados .container-geral-postulados {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  flex-direction: column;
+  background-color: var(--azul);
+  max-width: 100%;
+  padding: 2rem 0 2rem 0;
+  border-bottom-left-radius: 2rem;  
+  border-bottom-right-radius: 2rem; 
+  gap: 2rem;
+}
+
+.parte-2-parte-2-postulados .container-geral-postulados .dots-container {
+  display: flex;
+  flex-direction: row;
+  gap: 1em;
+}
+
+.parte-2-parte-2-postulados .container-geral-postulados .dot {
+  height: 3.4vh;
+  width: 3.4vh;
+  background-color: #ABABAB;
+  border-radius: 50%;
+  display: inline-block;
+  transition: transform 0.2s; 
+}
+
+.dot:hover:not(:disabled) {
+  transform: scale(1.2);
+  cursor: pointer;
+}
+
+.parte-2-parte-2-postulados .container-geral-postulados .container-setas-postulados {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  background-color: var(--azul);
+  width: fit-content;
+  padding: 0 2% 0 2%;
+  gap: 1rem;
+}
+
+.parte-2-parte-2-postulados .parte-central {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: var(--creme)
+}
+
+/* Postulados */
+#postulado-2 {
+  display: none;
+}
+
+#postulado-3 {
+  display: none;
+}
+
+#postulado-4 {
+  display: none;
+}
+
+#postulado-1 {
+  display: none;
+}
+
+
+
+.parte-2-parte-2-postulados .texto-postulados {
+  border: 0.1rem solid var(--creme);
+  border-top-left-radius: 2rem;  
+  border-top-right-radius: 2rem;  
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3em;
+  max-width: 120vh;
+  height: auto;
+}
+
+.parte-2-parte-2-postulados .texto-postulados p,
+.parte-2-parte-2-postulados .texto-postulados h4 {
+  padding: 0 10% 0 10%;
+}
+
+.parte-2-parte-2-postulados .texto-postulados h4 {
+  padding-top: 1em;
+  font-weight: bold;
+}
+
+.parte-2-parte-2-postulados .texto-postulados p {
+  padding-bottom: 1em;
+}
+
+.parte-2-parte-2-postulados .container-geral-postulados .parte-central .gif-postulado {
+  width: 100%;  
+  height: auto; 
+  max-width: 120vh;
+}
+
+.seta-esquerda {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  width: 0;
+  height: 0;
+  border-top: 70px solid transparent; 
+  border-bottom: 70px solid transparent; 
+  border-right: 40px solid var(--creme);
+  border-top-right-radius: 5px;
+  border-bottom-right-radius: 5px; 
+  outline: none; 
+  transition: transform 0.2s; 
+}
+
+.seta-direita {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  width: 0;
+  height: 0;
+  border-top: 70px solid transparent; 
+  border-bottom: 70px solid transparent; 
+  border-left: 40px solid var(--creme);
+  border-top-left-radius: 5px;
+  border-bottom-left-radius: 5px; 
+  outline: none; 
+  transition: transform 0.2s; 
+  
+}
+
+.seta-esquerda:hover:not(:disabled) {
+  transform: scale(1.1); 
+}
+
+.seta-direita:hover:not(:disabled) {
+  transform: scale(1.1); 
+}
+
+.seta-direita:disabled {
+  border-left: 40px solid #ABABAB;
+  cursor: not-allowed;
+}
+
+.seta-esquerda:disabled {
+  border-right: 40px solid #ABABAB;
+  cursor: not-allowed;
+}
+
+.container-parte-final-postulado-5 {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  text-align: left;
+  max-width: 120vh;
+  gap: 1rem;
+  padding: 1.2rem 0 0 0;
+}
+
+.container-parte-final-postulado-5 .atencao-postulado {
+  max-width: 10%;
+}
+
+.container-parte-final-postulado-5 .grafico-postulado {
+  max-width: 30%;
+}
+
+.container-pos-postulados {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10vh;
+}
+
+.container-pos-postulados .texto {
+  display: flex;
+  flex-direction: column;
+  gap: 2vh;
+}
+
+.uma-das-formas {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 20px;
+}
+
+.container-pos-postulados .texto .vertical-divider {
+  border-left: 3px solid var(--preto);
+  height: 3rem; 
+}
+
+
+/* Parte 2 - Parte 3 - Negações */
+.parte-2-parte-3-negacoes {
+  background-color: var(--creme);
+  padding: 4% 8% 4% 8%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.parte-2-parte-3-negacoes h4 {
+  text-align: center;
+  margin-bottom: 1.2rem;
+}
+
+.parte-2-parte-3-negacoes > p:nth-of-type(1) {
+  width: 90%;
+}
+
+
+.container-tabela-negacao {
+  display: grid;
+  grid-template-columns: 1fr;
+  background-color: var(--creme);
+  border-top-left-radius: 4rem; 
+  border-top-right-radius: 4rem;
+}
+
+
+
+.container-tabela-negacao .header {
+  background-color: var(--azul);
+  color: var(--creme);
+  width: 80vw;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  border-top-left-radius: 1rem; 
+  border-top-right-radius: 1rem;
+}
+
+.container-tabela-negacao .header button {
+  background-color: var(--azul);
+  color: var(--creme);
+  border: none;
+  padding: 5% 4% 5% 4%;
+  cursor: pointer;
+  transition: transform 0.3s; 
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.container-tabela-negacao .header button img {
+  transition: transform 0.3s ease;
+ max-width: 1rem;
+}
+
+.container-tabela-negacao .header button:nth-of-type(1) {
+  border-top-left-radius: 1rem; 
+}
+
+.container-tabela-negacao .header button:nth-of-type(3) {
+  border-top-right-radius: 1rem; 
+}
+
+.container-tabela-negacao .header button:hover {
+  background-color: var(--azul-claro);
+  color: var(--azul);
+
+}
+
+.container-tabela-negacao .content {
+  width: 80vw;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+}
+
+.container-tabela-negacao .content .section {
+  display: flex;
+  padding-right: 12%;
+  padding-left: 12%;
+  flex-direction: column;
+  gap: 1rem;
+  transition: opacity 0.1s ease-out, height 0.1s ease-out, padding 0.1s ease-out;
+  overflow: hidden;
+}
+
+/* efeito aparecer tabela negação */
+.container-tabela-negacao .content .section.appear-postulado {
+  height: 16em;
+  opacity: 1;
+  padding-top: 12%;
+  padding-bottom: 8%;
+}
+
+
+.container-tabela-negacao .content .section.hidden-postulado {
+  height: 0;
+  padding-top: 0;
+  padding-bottom: 0;
+  opacity: 0;
+}
+
+
+.container-tabela-negacao .content p {
+  color: var(--creme);
+}
+
+
+.box-cinza {
+  background-color: var(--cinza-escuro);
+}
+
+
+.flex {
+  display: flex;
+}
+
+
+
+/* Parte 2 - Parte 4 - Resultados */
+.triangulo-creme {
+  position: absolute;
+  top: 0;
+  left: 50%; 
+  transform: translate(-50%, 0); 
+  width: 0;
+  height: 0;
+  border-left: 2.5rem solid transparent;
+  border-right: 2.5rem solid transparent; 
+  border-top: 2rem solid var(--creme); 
+  z-index: 1; 
+}
+
+
+.parte-2-parte-4-resultados {
+  position: relative;
+  padding: 4% 7% 4% 7%;
+  max-width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--azul);
+}
+
+.parte-2-parte-4-resultados > p:nth-of-type(1),
+.parte-2-parte-4-resultados h4 {
+  max-width: 60vw;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.clique-nos {
+  text-align: left;
+  width: 75%;
+}
+
+.container-geral-resultados {
+  display: flex;
+  flex-direction: row;
+  justify-content: center; 
+  align-items: center;
+  width: 100%;
+}
+
+.container-botoes-resultados {
+  display: grid;
+}
+
+.container-botoes-resultados button {
+  background-color: var(--cinza-escuro);
+  color: var(--creme);
+  border: none;
+  padding: 5% 3vw 5% 3vw;
+  cursor: pointer;
+  transition: transform 0.3s; 
+  box-shadow: inset 3px 0 0 0 var(--creme); 
+  display: flex;
+  flex-direction: row;
+  gap: 0.8rem;
+  align-items: center;
+  justify-content: center;
+  height: 17vh;
+}
+
+.container-botoes-resultados button:hover {
+  background-color: var(--azul-claro);
+  color: var(--cinza-escuro);
+
+}
+
+.container-botoes-resultados  button img {
+  max-width: 0.65rem;
+  height: auto;
+  transition: transform 0.3s; 
+ }
+
+
+
+.container-textos-resultados {
+  display: grid;
+  align-items: center;
+  width: 50vw;
+}
+
+.container-botoes-resultados, 
+.container-textos-resultados {
+  height: 51vh;
+}
+
+.box-1, .box-2, .box-3 {
+  height: 17vh;
+
+}
+
+#caixa-texto-unica-paralela,
+#caixa-texto-duas-paralelas,
+#caixa-texto-nenhuma-paralela {
+  grid-template-columns: 1fr 1fr 1fr;
+  color: var(--preto);
+  padding: 2rem 5rem;
+  gap: 2rem;
+  height: 17vh;
+  place-items: center;
+}
+
+/* Traço */
+#caixa-texto-duas-paralelas,
+#caixa-texto-nenhuma-paralela {
+  box-shadow: inset 0 2px 0 0 var(--cinza-escuro);
+}
+
+.hidden-resultados {
+opacity: 0;
+display: none;
+}
+
+
+.box-creme {
+  background-color: var(--creme);
+}
+
+/* -- */
+
+.parte-2-parte-4-resultados .divisao-zigue-1 {
+  margin: 5rem 0;
+}
+
+.parte-2-parte-4-resultados .container-final-resultados {
+  display: flex;
+  flex-direction: row;
+  gap: 8vw;
+}
+
+
+.parte-2-parte-4-resultados .container-final-resultados .container-1 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+}
+
+
+
+.parte-2-parte-4-resultados .container-final-resultados .container-1 img {
+  width: 38vw;
+}
+
+.parte-2-parte-4-resultados .container-final-resultados .container-1 .nao-foi-possivel {
+  background-color: var(--cinza-escuro);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 1rem;
+  color: var(--creme);
+  padding: 3rem;
+  border-radius: 3rem;
+}
+
+.parte-2-parte-4-resultados .container-final-resultados .container-1 .nao-foi-possivel .vertical-divider {
+  border-left: 2px solid var(--creme);
+  height: 80%; 
+}
+
+.para-saber-resultados {
+  height: auto;
+  padding: 1% 3% 1% 3%;
+  background-color: var(--azul-claro);
+  color: var(--creme);
+  border-top-left-radius: 3rem; 
+  border-top-right-radius: 3rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5em;
+  box-shadow: 0 5px 0 var(--preto);
+}
+
+/* -- */
+
+/* Parte 2 - Parte 5 - Final */
+
+.parte-2-parte-5-final {
+  background-image: url('../assets/Parte%202/textura-3.jpg'); 
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  align-items: center;
+  padding: 4rem 0;
+  gap: 4vw;
+}
+
+.parte-2-parte-5-final .graficos-curvatura {
+  max-width: 80%;
+}
+
+.parte-2-parte-5-final .container {
+  display: flex;
+  flex-direction: row;
+  max-width: 100%;
+  padding: 0;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.parte-2-parte-5-final .container img {
+  max-width: 20%;
+}
+
+.parte-2-parte-5-final .container h4 {
+  text-align: center;
+  background-color: #E7E3DD;
+  padding: 2rem;
+  border-radius: 3rem;
+  max-width: 80%;
+}
+
+
+
+/* Parte 3 - Geometrias Não Euclidianas */
+.parte-3-geometrias {
+  background-color: var(--azul);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 8% 8% 2rem 8%;
+  gap: 2rem;  
+}
+
+/* Título */
+.titulo-parte-3 {
+  align-self: flex-start;
+  display: flex;
+  flex-direction: row;
+  align-items: start;
+  margin-bottom: 1rem;
+}
+
+.titulo-parte-3 img {
+  height: 2.3em; 
+  width: auto;
+  margin-left: 8px; 
+  
+}
+
+.parte-3-geometrias .titulo-parte-3 h2 {
+  font-weight: 900;
+}
+
+.parte-3-geometrias .tipos-geometrias {
+  max-width: 60vw;
+}
+
+
+  /* Parte 3 - Geometrias Não Euclidianas - Parte 1 - Geometria Hiperbólica */
+  .parte-3-parte-1-hiperbolica {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 8% 8% 4% 8%;
+    background-color: var(--azul-claro);
+    position: relative;
+    overflow: hidden;
+
+  }
+
+  .parte-3-parte-1-hiperbolica .banner-hiperbolica {
+    max-width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: auto;
+    z-index: 0;
+    object-fit: cover; }
+
+    /* Título Hiperbólico */
+  .parte-3-parte-1-hiperbolica .container-texto {
+    align-self: flex-start;
+  }
+
+  .parte-3-parte-1-hiperbolica .geometria-hiperbolica {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+  }
+
+  .parte-3-parte-1-hiperbolica .container-texto .vertical-divider {
+    border-left: 0.2rem solid var(--preto);
+    height: 4rem;
+  }
+     /* --- */
+
+     /* Geogebra Hiperbólica */
+     #geogebra-hiperbolica {
+      height: 600px;
+      margin-top: 3rem;
+      max-width: 100%;
+  }
+
+  .divisao-zigue-1-pontos {
+    margin: 3rem 0;
+  }
+
+    /* Tabela Pontos Hiperbólico */
+    .parte-3-parte-1-hiperbolica  .dots-container-2 {
+      display: flex;
+      flex-direction: row;
+      gap: 1em;
+      margin: 1.5rem auto 1rem auto;
+    }
+
+    .parte-3-parte-1-hiperbolica  .dots-container-2 .dot-2 {
+      height: 3.4vh;
+      width: 3.4vh;
+      background-color: var(--cinza-escuro);
+      border-radius: 50%;
+      display: inline-block;
+      transition: transform 0.2s; 
+    }
+
+    .dot-2:hover:not(:disabled) {
+      transform: scale(1.2);
+      cursor: pointer;
+    }
+
+  .container-pontos-hiperbolico {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    background-color: var(--preto);
+    max-width: 865px;
+    border-radius: 11rem;
+    border-top-right-radius: 2rem;
+    border-bottom-right-radius: 2rem;
+}
+
+.container-pontos-hiperbolico .image-wrapper {
+    position: relative;
+    overflow: hidden; 
+    width: 350px;
+    height: 350px;
+    border-radius: 10rem;
+}
+
+.container-pontos-hiperbolico .image-wrapper img {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    max-width: 205%;
+}
+
+
+.container-pontos-hiperbolico .container-texto-pontos {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    padding: 2rem;
+    color: #fff;
+    background-color: var(--preto);
+    border-top-right-radius: 2rem;
+    border-bottom-right-radius: 2rem;
+}
+
+.container-pontos-hiperbolico .container-texto-pontos p {
+  align-self: start;
+}
+
+/* Botão */
+.container-botoes-pontos {
+  display: flex;
+  flex-direction: row;
+  gap: 7rem;
+  margin-top: 1rem;
+}
+
+.container-botoes-pontos button {
+  height: auto;
+  margin: 10px;
+  background-color: transparent;
+  font-size: 1.4rem;
+  margin: 5px;
+  color: var(--preto);
+  border: 2px solid var(--preto);
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  font-weight: bold;
+  padding: 0.2rem 0.6rem;
+  border-radius: 4px;
+  transition: transform 0.2s; 
+}
+
+.container-botoes-pontos button img,
+.container-botoes-pontos button img {
+    width: 0.8em;
+    height: auto;
+}
+
+.botao-anterior-ponto:disabled,
+.botao-proximo-ponto:disabled {
+    color: var(--cinza-escuro);
+    border: 2px solid var(--cinza-escuro);
+}
+
+.botao-proximo-ponto:hover:not(:disabled),
+.botao-anterior-ponto:hover:not(:disabled) {
+    transform: scale(1.02);
+    background-color: var(--preto);
+    color: var(--azul-claro);
+    border-color: var(--azul-claro);
+    cursor: pointer;
+}
+
+.botao-proximo-ponto:active:not(:disabled),
+.botao-anterior-ponto:active:not(:disabled) {
+    transform: scale(1.02);
+}
+
+.botao-proximo-ponto:active:not(:disabled),
+.botao-anterior-ponto:active:not(:disabled) {
+    transform: scale(1.02);
+}
+
+.botao-proximo-ponto:disabled,
+.botao-anterior-ponto:disabled {
+  cursor: not-allowed;
+}
+
+
+
+
+
+  /* Parte 3 - Geometrias Não Euclidianas - Parte 2 - Geometria Elíptica */
+  .parte-3-parte-2-eliptica {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 8% 8% 4% 8%;
+    background-color: var(--preto);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .parte-3-parte-2-eliptica p:nth-child(4) {
+    margin-bottom: 1rem;
+  }
+
+  .parte-3-parte-2-eliptica .banner-eliptica {
+    max-width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: auto;
+    z-index: 0;
+    object-fit: cover; }
+
+
+    /* Título Elíptica */
+    .parte-3-parte-2-eliptica .container-texto {
+      align-self: flex-start;
+    }
+
+    .parte-3-parte-2-eliptica .geometria-eliptica {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    .parte-3-parte-2-eliptica .container-texto .vertical-divider {
+      border-left: 0.2rem solid var(--azul-claro);
+      height: 4rem;
+    }
+
+    .parte-3-parte-2-eliptica .divisao-zigue-charada {
+      margin: 3rem 0;
+    }
+
+    /* Charada */
+    .container-header-charada {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: row;
+      gap: 2rem;
+    }
+
+    .container-header-charada img {
+      max-width: 28%;
+      height: auto;
+    }
+
+    .container-header-charada p {
+      background-color: var(--azul-claro);
+      padding: 2rem;
+      max-width: 48%;
+      border-radius: 1rem;
+    }
+
+    .botao-charada {
+      margin-top: 2rem;
+      display: flex;
+      flex-direction: row;
+      justify-content: flex-start;
+      align-items: center;
+      gap: 0.4rem;
+      width: 100%;
+      background-color: var(--azul-claro);
+      font-size: 1.4rem;
+      color: var(--preto);
+      border-top-left-radius: 1rem;
+      border-top-right-radius: 1rem;
+      padding: 0.2rem 1rem;
+      border: none;
+      cursor: pointer;
+    }
+
+    .botao-charada:hover {
+      background-color: var(--azul);
+      color: var(--azul-claro);
+    }
+
+    .botao-charada img {
+      max-width: 1.1rem;
+      transition: transform 0.2s; 
+    }
+
+    .botao-charada-rotate {
+      transform: rotate(180deg);
+    }
+
+    .hidden-charada {
+      max-height: 0;
+      opacity: 0;
+      padding: 0rem;
+    }
+
+    .show-charada {
+      max-height: 1000px; 
+      opacity: 1;
+      padding-top: 2rem;
+      padding-bottom: 2rem;
+    }
+
+.botao-charada,
+.container-charada {
+  max-width: 70vw;
+}
+
+    .container-charada {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--azul-claro);
+      border-bottom-left-radius: 1rem;
+      border-bottom-right-radius: 1rem;
+      padding-left: 2rem;
+      padding-right: 2rem;
+      overflow: hidden; 
+      transition: max-height 0.4s ease, opacity 0.4s ease, padding 0.4s ease;
+    }
+
+    .container-charada .container-1 {
+      display: flex;
+      flex-direction: row;
+      align-items: flex-start;
+      gap: 2rem;
+    }
+
+    .container-charada .container-1a {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .container-charada .container-1a p:nth-child(3) {
+      align-self: center;
+      display: flex;
+      flex-direction: row;
+      padding: 1rem;
+      background-color: var(--preto);
+      text-align: center;
+      border-radius: 2rem;
+      max-width: 80%;
+    }
+   
+
+    .container-charada .container-1 img {
+      width: 100%;
+      max-width: 30%; 
+      height: auto;   
+      object-fit: contain;
+    }
+
+    .parte-3-parte-2-eliptica .se-houvesse-pensado {
+      max-width: 60%;
+    }
+
+      /* Geogebra Geometria Elíptica */
+      #geogebra-eliptica {
+        height: 600px;
+        margin-top: 3rem;
+        margin-bottom: 3rem;
+        width: 100%;
+        max-width: 100%;
+    }
+
+        /* Tabela Pontos Elíptica */
+        .parte-3-parte-2-eliptica  .dots-container-3 {
+          display: flex;
+          flex-direction: row;
+          gap: 1em;
+          margin: 1.5rem auto 1rem auto;
+        }
+    
+        .parte-3-parte-2-eliptica  .dots-container-3 .dot-3 {
+          height: 3.4vh;
+          width: 3.4vh;
+          background-color: var(--cinza-escuro);
+          border-radius: 50%;
+          display: inline-block;
+          transition: transform 0.2s; 
+        }
+    
+        .dot-3:hover:not(:disabled) {
+          transform: scale(1.2);
+          cursor: pointer;
+        }
+    
+      .container-pontos-eliptica {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        background-color: var(--cinza-escuro);
+        height: 350px;
+        border-radius: 1.5rem;
+    }
+    
+    .container-pontos-eliptica .image-wrapper {
+        position: relative;
+        overflow: hidden; 
+        width: 350px;
+        height: 350px;
+        border-top-left-radius: 1.5rem;
+        border-bottom-left-radius: 1.5rem;
+    }
+    
+    .container-pontos-eliptica .image-wrapper img {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 110%;
+    }
+    
+    
+    .container-pontos-eliptica .container-texto-pontos {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 2rem;
+        padding: 2rem;
+        color: #fff;
+        background-color: var(--cinza-escuro);
+        border-radius: 1.5rem;
+
+    }
+    
+    .container-pontos-eliptica .container-texto-pontos p {
+      align-self: start;
+    }
+
+    /* Botão */
+    .container-botoes-pontos-eliptica {
+      display: flex;
+      flex-direction: row;
+      gap: 7rem;
+      margin-top: 1rem;
+    }
+
+    .container-botoes-pontos-eliptica button {
+      height: auto;
+      margin: 10px;
+      background-color: transparent;
+      font-size: 1.4rem;
+      margin: 5px;
+      color: var(--azul-claro);
+      border: 2px solid var(--azul-claro);
+      display: flex;
+      align-items: center;
+      gap: 25px;
+      font-weight: bold;
+      padding: 0.2rem 0.6rem;
+      border-radius: 4px;
+      transition: transform 0.2s; 
+    }
+
+    .container-botoes-pontos-eliptica button img,
+    .container-botoes-pontos-eliptica button img {
+        width: 0.8em;
+        height: auto;
+    }
+
+    .container-botoes-pontos-eliptica .botao-anterior-ponto:disabled,
+    .container-botoes-pontos-eliptica .botao-proximo-ponto:disabled {
+        color: var(--cinza-escuro);
+        border: 2px solid var(--cinza-escuro);
+    }
+
+    .container-botoes-pontos-eliptica .botao-proximo-ponto:hover:not(:disabled),
+    .container-botoes-pontos-eliptica .botao-anterior-ponto:hover:not(:disabled) {
+        background-color: var(--azul-claro);
+        color: var(--preto);
+        border-color: var(--preto);
+    }
+
+   
+
+/* Parte 4 - Conclusão */
+.parte-4-conclusao {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--marrom);
+  align-items: flex-start;
+  justify-content: center;
+  padding: 4% 20% 4% 20%;
+
+}
+
+.titulo-parte-4 {
+  display: flex;
+  flex-direction: row;
+  align-items: start;
+  margin-bottom: 4%;
+}
+
+.titulo-parte-4 img {
+  height: 2.3em; 
+  width: auto;
+  margin-left: 8px; 
+}
+
+.parte-4-conclusao h2 {
+  font-weight: 900;
+  color: var(--creme);
+  margin-bottom: 2rem;
+}
+
+.parte-4-conclusao .divisao-zigue-1 {
+  margin: 2.5rem 0;
+  align-self: center;
+}
+
+.parte-4-conclusao p {
+  margin-top: 1rem;
+}
+
+/* Referências */
+.container-referencias {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding-left: 2rem;
+  padding-right: 2rem;
+  max-width: 100%;
+  background-color: var(--cinza-escuro);
+  border-bottom-left-radius: 1rem;
+  border-bottom-right-radius: 1rem;
+  overflow: hidden; 
+  transition: max-height 0.4s ease, opacity 0.4s ease, padding 0.4s ease;
+}
+
+.container-referencias p {
+  color: var(--creme);
+  word-wrap: break-word;
+}
+
+.hidden-referencias {
+  max-height: 0;
+  opacity: 0;
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+.show-referencias {
+  opacity: 1;
+  padding-top: 1rem;
+  padding-bottom: 3rem;
+}
+
+.parte-4-conclusao button {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 0.4rem;
+  width: 100%;
+  background-color: var(--cinza-escuro);
+  border-top-left-radius: 1rem;
+  border-top-right-radius: 1rem;
+  font-size: 1.2rem;
+  color: var(--preto);
+  padding: 0.2rem 2rem;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.parte-4-conclusao button:hover {
+  background-color: var(--azul-claro);
+}
+
+.parte-4-conclusao button img {
+  max-width: 1.1rem;
+  transition: transform 0.2s; 
+}
+
+.parte-4-conclusao a {
+  text-decoration: none;
+  color: var(--creme);
+}
+
+.parte-4-conclusao a:hover {
+  text-decoration: underline;
+  color: var(--azul-claro);
+}
+
+.modal-body p {
+  color: var(--azul-claro);
+}
+
+
+/* Footer */
+footer {
+  background-color: var(--preto);
+  color: var(--azul-claro)
+}
+
+
+@media (max-width: 1199px) {
+  .special-hide-2,
+  .special-hide-3 {
+    display: none;
+  }
+
+  .parte-2-contexto .container-texto-livro .container-texto {
+    padding-top: 0%; 
+  }
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+

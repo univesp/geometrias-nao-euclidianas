@@ -1,0 +1,1025 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta property="og:image" content="assets/fb-share.png">
+  <meta name="author" content="Univesp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+  <meta name="description" property="og:description"
+  content="">
+
+  <title>Univesp | Geometrias Não Euclidianas</title>
+
+  <link rel="shortcut icon" href="https://apps.univesp.br/common/favicon.ico" type="image/x-icon"/>
+
+  <!-- Arquivos Bootstrap -->
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.2.1/css/bootstrap.min.css" integrity="sha384-GJzZqFGwb1QTTN6wy59ffF1BuGJpLSa9DkKMp0DgiMDm4iYMj70gZWKYbI706tWS" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://code.jquery.com/ui/1.12.1/themes/smoothness/jquery-ui.css">
+
+  <!-- Ícones por Font Awesome -->
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.6.3/css/all.css" integrity="sha384-UHRtZLI+pbxtHCWp1t77Bi1L4ZtiqrqD80Kn4Z8NTSRyMA2Fd33n5dQ8lWUE00s/" crossorigin="anonymous">
+  <!-- Ícones por Material Icons -->
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+  <!-- Tipografia institucional por Google Fonts -->
+  <link href="https://fonts.googleapis.com/css?family=Barlow:300,400,700|Open+Sans:400,400i,700,700i" rel="stylesheet">
+
+  <!-- Compartilhamento por jsSocials -->
+  <link type="text/css" rel="stylesheet" href="https://cdn.jsdelivr.net/jquery.jssocials/1.4.0/jssocials.css" />
+  <link type="text/css" rel="stylesheet" href="https://cdn.jsdelivr.net/jquery.jssocials/1.4.0/jssocials-theme-minima.css" />
+
+  <!-- Animate CSS. Descomente se for utilizar. Caso contrário, remova. -->
+  <!-- <link rel="stylesheet" href="https://apps.univesp.br/common/animate.css"> -->
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="https://apps.univesp.br/common/rea-geral-2.1.css"> 
+  <!-- <link rel="stylesheet" href="../common/rea-geral-2.1.css">   -->
+  <link rel="stylesheet" href="stylesheets/nav_footer.css">
+  <link rel="stylesheet" href="stylesheets/main.css">
+  <link rel="stylesheet" href="stylesheets/media-mobile.css">
+  <link rel="stylesheet" href="stylesheets/media-small.css">
+  <link rel="stylesheet" href="stylesheets/media-tablet.css">
+
+  <!-- JS -->
+  <script src="javascripts/script.js"></script>
+  <script src="https://cdn.geogebra.org/apps/deployggb.js"></script>
+
+
+<!--[if gte mso 9]><xml>
+<mso:CustomDocumentProperties>
+<mso:display_urn_x003a_schemas-microsoft-com_x003a_office_x003a_office_x0023_Editor msdt:dt="string">William Kimura</mso:display_urn_x003a_schemas-microsoft-com_x003a_office_x003a_office_x0023_Editor>
+<mso:Order msdt:dt="string">23300.0000000000</mso:Order>
+<mso:display_urn_x003a_schemas-microsoft-com_x003a_office_x003a_office_x0023_Author msdt:dt="string">Celso Roberto Lourenco</mso:display_urn_x003a_schemas-microsoft-com_x003a_office_x003a_office_x0023_Author>
+<mso:ContentTypeId msdt:dt="string">0x010100A38F8AD45AFCC2449EE864BD78216A31</mso:ContentTypeId>
+<mso:xd_Signature msdt:dt="string"></mso:xd_Signature>
+<mso:TemplateUrl msdt:dt="string"></mso:TemplateUrl>
+<mso:ComplianceAssetId msdt:dt="string"></mso:ComplianceAssetId>
+<mso:xd_ProgID msdt:dt="string"></mso:xd_ProgID>
+<mso:_SourceUrl msdt:dt="string"></mso:_SourceUrl>
+<mso:_SharedFileIndex msdt:dt="string"></mso:_SharedFileIndex>
+</mso:CustomDocumentProperties>
+</xml><![endif]-->
+</head>
+
+<body class="d-flex flex-column">
+
+  <!-- Utilizar essa DIV caso o REA não se adapte a todos os tamanhos de tela -->
+  <!-- <div class="esconder-tela-pequena"> -->
+
+  <!-- Menu -->
+  <!--///////////////////////////////////////////////////////////////
+  Classe para nav
+  - padrão => header estático
+  - class="header-dinamico" => header possui posição fixa e é mostrado apenas quando a página está no topo (necessário ajustar padding ou margin superior e inferior do main).
+  //////////////////////////////////////////////////////////////////-->
+  <!-- <nav class="header-dinamico"> -->
+  <nav class="header-dinamico">
+    <div class="container">
+      <!-- Logo -->
+      <div class="logo">
+        <a class="pularNavegacao" href="#conteudoPrincipal">Pular para Conteúdo Principal</a>
+        <a href="https://univesp.br/" target="_blank">
+          <img src="https://apps.univesp.br/common/traco-positiva.svg" alt="Link para site institucional. Logotipo da universidade formado pela palavra Univesp, sendo a letra V estilizada.">
+          <!-- outras opções de img src: colorida-negativa.svg, traco-positiva.svg, traco-negativa.svg -->
+        </a>
+      </div>
+      <!-- Compartilhamento -->
+      <ul class="nav justify-content-end">
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" data-toggle="dropdown" href="#" role="button" aria-haspopup="true" aria-expanded="false">
+            <i class="material-icons" aria-label="Opções de Compartilhamento">share</i>
+          </a>
+          <div class="dropdown-menu dropdown-menu-right">
+            <div class="sharing"></div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Conteúdo -->
+  <main id="conteudoPrincipal">
+      <div class="titulo">
+        <img src="assets/titulo.jpg" alt="Imagem título" class="mobile-hide">
+        <img src="assets/título-mobile.jpg" alt="Imagem título" class="desktop-hide tablet-hide small-hide">
+      </div>
+
+      <div class="banner banner-titulo-parte-1">
+        <img src="assets/Parte 1/banner divisao titulo parte 1.jpg" alt="Banner">
+      </div>
+
+      <div class="nav-menu mobile-hide">
+        <a href="#apresentacao" class="nav-item">Apresentação</a>
+        <a href="#contexto" class="nav-item">Contexto Histórico</a>
+        <a href="#geometrias" class="nav-item">Geometrias Não Euclidianas</a>
+        <a href="#conclusao" class="nav-item">Conclusão</a>
+      </div>
+
+      <div class="nav-menu-mobile-container desktop-hide tablet-hide small-hide">
+        <div class="nome-secao-container">
+          <button class="ham-icon"><img src="assets/icones-diversos/ham.svg"></button>
+          <p></p>
+        </div>
+        <div class="mobile-dropdown-menu hidden">
+          <a href="#apresentacao">Apresentação</a>
+          <a href="#contexto">Contexto Histórico</a>
+          <a href="#geometrias">Geometrias Não Euclidianas</a>
+          <a href="#conclusao">Conclusão</a>
+        </div>
+      </div>
+   
+
+
+
+<!-- Parte 1 -->  
+      <section id="apresentacao">
+      <div class="parte-1-apresentacao">
+        <div class="container-geral">
+          <div class="container-1">
+
+          <div class="titulo-parte-1"><h2>APRESENTAÇÃO</h2><img src="assets/Parte 1/icone-titulo-parte-1.png"></div>
+            <h4>Você sabe o que é geometria?</h4>
+            <p>Geometria significa <span class="medicao-da-terra"><span class="bold underline">medição da terra.</span> Segundo estudos, a geometria surgiu da necessidade de povos antigos em medir, sendo necessária para o trabalho de artesões, carpinteiros, pedreiros etc. Logo, 1000 anos a.C. já havia conhecimentos de geometria, apesar de naquele contexto não serem chamados de geometria.</p>
+            <img class="ilustra-geometrias" src="assets/Parte 1/ilustração 1.jpg" alt="Banner">
+            <p class="desktop-hide tablet-hide">Muito provavelmente, quando você pensa em geometria lembra do que aprendeu no ensino básico, médio e superior com os estudos de <span class="bold">geometria plana, geometria espacial e geometria analítica,</span> certo?</p>
+            <div class="muito-provavelmente-paragrafo desktop-hide mobile-hide small-hide">
+              <figure>
+              <img src="assets/Parte 1/euclides.jpg" class="retrato-euclides desktop-hide" alt="Euclides retrato">
+              <figcaption>Encyclopædia Britannica</figcaption>
+            </figure><p>Muito provavelmente, quando você pensa em geometria lembra do que aprendeu no ensino básico, médio e superior com os estudos de <span class="bold">geometria plana, geometria espacial e geometria analítica,</span> certo? Bom, todos esses estudos estão centrados no que se chama hoje de <span class="bold highlight-creme-2">geometria euclidiana,</span> nome dado em homenagem ao matemático grego Euclides, considerado o pai da geometria.</p></div>
+            
+            <div class="muito-provavelmente-paragrafo desktop-hide tablet-hide"><figure>
+              <img src="assets/Parte 1/euclides.jpg" class="retrato-euclides" alt="Euclides retrato">
+              <figcaption>Encyclopædia Britannica</figcaption>
+            </figure>
+            <div class="container-paragrafo">
+              <p>Bom, todos esses estudos estão centrados no que se chama hoje de <span class="highlight-creme-2 bold">geometria euclidiana,</span> nome dado em homenagem ao matemático grego Euclides, considerado o pai da geometria.</p>
+              <img src="assets/icones-divisao-preto.svg" id="divisao-formas" class="desktop-hide tablet-hide mobile-hide">
+            </div>
+            </div>
+
+          </div>
+          
+          <figure class="tablet-hide small-hide mobile-hide">
+            <img src="assets/Parte 1/euclides.jpg" class="retrato-euclides tablet-hide small-hide mobile-hide" alt="Euclides retrato">
+            <figcaption>Encyclopædia Britannica</figcaption>
+          </figure>
+          
+        </div>
+        <div class="muito-provavelmente-paragrafo tablet-hide mobile-hide small-hide"><p>Muito provavelmente, quando você pensa em geometria lembra do que aprendeu no ensino básico, médio e superior com os estudos de <span class="bold">geometria plana, geometria espacial e geometria analítica,</span> certo? Bom, todos esses estudos estão centrados no que se chama hoje de <span class="highlight-creme-2 bold">geometria euclidiana,</span> nome dado em homenagem ao matemático grego Euclides, considerado o pai da geometria.</p></div>
+
+        <img src="assets/icones-divisao-preto.svg" id="divisao-formas" class="small-hide">
+
+      </div>
+
+      <div class="parte-1-apresentacao-parte-2">
+
+        <div class="grafico-1">
+          <p>Agora, veja a seguinte imagem, nela há duas retas, <span class="italic">m</span> e <span class="italic">n</span>, <span class="bold">paralelas entre si</span> e <span>perpendiculares ao eixo <span class="italic">y </span>:</span></p>
+          <figure>
+            <img src="assets/Parte 1/Parte 1 - Parte 2/1.jpg" alt="Imagem de um semiplano com o eixo x e eixo y maior igual a zero. Centrado no ponto (0,0) há duas semicircunferências, n (de raio menor) e m (de raio maior), ambas intersectam o eixo y em pontos distintos, e por cada um desses pontos passa um vetor, paralelos entre si.">
+            <figcaption><span class="bold">Figura 1:</span> Semiplano de Poincaré</figcaption>
+          </figure>
+        </div>
+
+        <img src="assets/Divisões/divisao-1.png" class="divisao-zigue-1" alt="Divisão Ziguezague">
+
+        <div class="grafico-2">
+          <p>Nesta imagem há um <span class="bold">triângulo ABC</span> com soma de ângulos internos <span>menor que 180º:</span></p>
+          <figure>
+            <img src="assets/Parte 1/Parte 1 - Parte 2/2.jpg" alt="Imagem de uma circunferência. Dentro dela há três arcos de circunferência, o primeiro delimitado pelos pontos AB, o segundo por BC e o terceiro por CA. Os pontos A, B e C são vértices do triângulo formado pelos arcos de circunferência. O triângulo possui três ângulos internos: alfa, beta e gama">
+            <figcaption><span class="bold">Figura 2:</span> Disco de Poincaré</figcaption>
+          </figure>
+        </div>
+
+        <div class="container-curioso">
+          <img src="assets/Parte 1/Parte 1 - Parte 2/3.png" class="small-hide mobile-hide">
+          <div class="curioso"><p>Curioso, não? Bem diferente dos conceitos aprendidos sobre retas e triângulos da geometria euclidiana. Esses são somente alguns exemplos do que se pode ver no contexto das <span class="bold">geometrias não euclidianas.</span></p></div>
+          <img src="assets/Parte 1/Parte 1 - Parte 2/4.png" class="small-hide mobile-hide">
+        </div>
+
+        <div class="container-final">
+          <img src="assets/Divisões/divisao-2.png">
+          <h3 class="bold creme">COMECE A
+            EXPLORAR!
+          </h3>
+          <img src="assets/Divisões/divisao-2.png">
+        </div>
+      </div>
+
+      <div class="banner banner-historia">
+        <div class="blue-triangle"></div>
+        <img src="assets/Parte 2/banner-historia.jpg" alt="Banner">
+      </div>
+
+    </section>
+
+
+
+<!-- Parte 2 -->   
+<section id="contexto">   
+      <div class="parte-2-contexto">
+
+        <div class="titulo-parte-2"><h2>CONTEXTO HISTÓRICO</h2><img src="assets/Parte 2/icone-titulo-parte-2.png"></div>
+        <p class="paragrafo-contexto-creme special-hide-1">Para entender o surgimento das <span class="bold"><span class="highlight-azul observe">geometrias não euclidianas</span></span> é necessário compreender um pouco sobre a concepção da geometria euclidiana, que foi formalmente desenvolvida no livro <span class="italic">Os elementos</span>, escrito pelo matemático grego Euclides por volta de 300 anos a.C.</p>
+        <div class="container-cima">
+          <div class="container-1">
+            
+            <p class="paragrafo-contexto-creme special-hide-2 mobile-hide">Para entender o surgimento das <span class="bold"><span class="highlight-azul">geometrias não euclidianas</span></span> é necessário compreender um pouco sobre a concepção da geometria euclidiana, que foi formalmente desenvolvida no livro <span class="italic">Os elementos</span>, escrito pelo matemático grego Euclides por volta de 300 anos a.C.</p>
+            
+            <div class="container-texto-livro mobile-hide">
+              <figure >
+                <img src="assets/Parte 2/capa.jpg" alt="Imagem da capa do livro Os elementos, capa de formato retangular, roxa, que apresenta o título “Os elementos”, logo abaixo o nome do autor “Euclides” e no rodapé da capa o nome da editora “Editora Unesp”." class="capa-livro">
+                <figcaption class="creme">1. Editora Unesp</figcaption>
+              </figure>
+              <div class="container-texto">
+                <div class="container-os-elementos">
+                  <p>O livro <span class="italic">Os elementos</span> é originalmente composto por 13 livros. Nele são demonstradas 465 proposições. Tornou-se um livro importante por ser inédito até então, com o seu desenvolvendo lógico trazendo uma <span class="bold">geometria axiomática.</span></p>
+                  <p class="bold tablet-hide small-hide ">A imagem ao lado é da tradução direta do grego antigo para português do professor Irineu Bicudo.</p>
+                </div>
+                  <div class="nesse-livro-container">
+                    <p class="paragrafo-contexto-creme special-hide-3">Nesse livro Euclides desenvolve, a partir de <span class="bold highlight-azul">5 axiomas e 5 postulados</span> — tidos como princípios básicos —, proposições e teoremas importantes para a <span class="bold"><span class="highlight-azul">construção da geometria.</span></span></p>
+                  </div>
+              </div>
+            </div>
+
+            <div class="container-texto-livro-mobile desktop-hide small-hide tablet-hide">
+              <figure>
+                <img src="assets/Parte 2/capa.jpg" alt="Imagem da capa do livro Os elementos, capa de formato retangular, roxa, que apresenta o título “Os elementos”, logo abaixo o nome do autor “Euclides” e no rodapé da capa o nome da editora “Editora Unesp”." class="capa-livro">
+                <figcaption class="creme">1. Editora Unesp</figcaption>
+              </figure>
+                  <p>O livro <span class="italic">Os elementos</span> é originalmente composto por 13 livros. Nele são demonstradas 465 proposições. Tornou-se um livro importante por ser inédito até então, com o seu desenvolvendo lógico trazendo uma <span class="bold">geometria axiomática.</span></p>
+                  <p class="bold">A imagem acima é da tradução direta do grego antigo para português do professor Irineu Bicudo.</p>
+
+            </div>
+
+            <div class="container-parte-inferior mobile-hide">
+              <p class="bold desktop-hide mobile-hide creme">A imagem acima é da tradução direta do grego antigo para português do professor Irineu Bicudo.</p>
+              <p class="paragrafo-contexto-creme special-hide-4">Nesse livro Euclides desenvolve, a partir de <span class="bold highlight-azul">5 axiomas e 5 postulados</span> — tidos como princípios básicos —, proposições e teoremas importantes para a <span class="bold"><span class="highlight-azul">construção da geometria.</span></span></p>
+            </div>
+            </div>
+
+
+          <figure class="figure-retrato-euclides-2 small-hide mobile-hide">
+            <img src="assets/Parte 2/euclides.png" alt="Euclides Retrato Preto e Branco" class="retrato-euclides-2">
+            <figcaption class="creme">2. Welcome Collection</figcaption>
+          </figure>
+            
+        </div>
+
+        <p class="paragrafo-contexto-creme desktop-hide tablet-hide small-hide">Nesse livro Euclides desenvolve, a partir de <span class="bold highlight-azul">5 axiomas e 5 postulados</span> — tidos como princípios básicos —, proposições e teoremas importantes para a <span class="bold"><span class="highlight-azul">construção da geometria.</span></span></p>
+
+        <div class="para-saber">
+          <h5 class="bold">Para saber!</h5>
+          <div class="container-cima">
+            <ul>
+              <li><span class="bold">Axiomas</span> (ou noções comuns) são verdades óbvias que, portanto, não precisam ser provadas.</li>
+              <div class="vertical-divider"></div>
+              <li><span class="bold">Postulados</span> são verdades que são assumidas como verdadeiras sem prova.</li>
+            </ul>
+          </div>
+          <p class="bold creme">É a partir deles que Euclides conseguiu demonstrar/deduzir as proposições e os teoremas que desenvolveu.</p>
+          <img src="assets/icones-divisao-creme.svg" id="divisao-formas">
+        </div>
+
+        <p class="em-especial creme">Em especial, o <span class="bold highlight-azul">5º postulado de Euclides,</span> conhecido também como <span class="bold highlight-azul">“postulado das paralelas”,</span> chamou a atenção dos matemáticos tempos depois, pois algo que deveria ser intuitivo, como os demais axiomas e postulados básicos, não era; este postulado não era sucinto e nada trivial.</p>
+
+        <img src="assets/Divisões/divisao-1.png" class="divisao-zigue-1" alt="Divisão Ziguezague">
+
+        <h5 class="creme bold">Veja uma tradução atual desses postulados:</h5>
+
+      </div>
+
+      <div class="parte-2-parte-2-postulados">
+        <div class="container-geral-postulados">
+          <div class="dots-container">
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+          </div>
+          <div class="container-setas-postulados">
+            <button class="seta-esquerda"></button>
+
+            <div class="parte-central" id="postulado-1">
+              <div class="dots"></div>
+              <div class="texto-postulados">
+                <h4>1º Postulado</h4>
+                <p class="creme">Pode-se traçar uma <span class="bold">única reta</span> ligando <span class="bold">dois pontos distintos.</span></p>
+                <img class="gif-postulado" src="assets/Parte 2/graficos-gif/1-postulado.gif" alt="Gif de dois pontos A e B distintos, pelos pontos é traçada uma reta ligando-os.">
+              </div>           
+            </div>
+
+            <div class="parte-central" id="postulado-2">
+              <div class="dots"></div>
+              <div class="texto-postulados">
+                <h4>2º Postulado</h4>
+                <p class="creme">Uma linha reta pode ser <span class="bold">prolongada indefinidamente.</span></p>
+                <img class="gif-postulado" src="assets/Parte 2/graficos-gif/2-postulado.gif" alt="Gif de uma reta definida pelos pontos A e B distintos, a reta é prolongada
+
+                indefinidamente em ambos os lados.">
+              </div>           
+            </div>
+
+            <div class="parte-central" id="postulado-3">
+              <div class="dots"></div>
+              <div class="texto-postulados">
+                <h4>3º Postulado</h4>
+                <p class="creme">Pode-se traçar um círculo com <span class="bold">qualquer centro</span> e <span class="bold">qualquer raio.</span></p>
+                <img class="gif-postulado" src="assets/Parte 2/graficos-gif/3-postulado.gif" alt="Gif de um ponto P que é ponto inicial do raio r definido. Com centro em P e o
+
+                raio r é traçada uma circunferência.">
+              </div>           
+            </div>
+
+            <div class="parte-central" id="postulado-4">
+              <div class="dots"></div>
+              <div class="texto-postulados">
+                <h4>4º Postulado</h4>
+                <p class="creme">Todos os ângulos retos são <span class="bold">iguais.</span></p>
+                <img class="gif-postulado" src="assets/Parte 2/graficos-gif/4-postulado.gif" alt="Gif de dois triângulos retângulos distintos, o primeiro, de ângulo reto A1, é maior e o segundo, de ângulo reto A2, é menor. O triângulo menor se desloca de forma a deixar o seu ângulo A2 no mesmo lugar espacial do ângulo A1 do triângulo maior. A1 e A2 são iguais.">
+              </div>           
+            </div>
+
+            <div class="parte-central" id="postulado-5">
+              <div class="dots"></div>
+              <div class="texto-postulados">
+                <h4>5º Postulado</h4>
+                <p class="creme">Se uma reta secante a duas outras formam ângulos, de um mesmo lado dessa secante, cuja soma é menor que dois ângulos retos, então essas retas, se prolongadas suficientemente, <span class="bold">irão se encontrar em um ponto desse mesmo lado.</span></p>
+                <img class="gif-postulado" src="assets/Parte 2/graficos-gif/5-postulado.gif" alt="Gif de duas retas, r e s. Por essas retas uma terceira reta secante a elas é traçada, formando os ângulos alfa e beta de um mesmo lado da secante. A soma alfa mais beta é menor do que 180º. Prolonga-se as retas r e s indefinidamente e elas se encontram em um ponto A.">
+              </div>
+              
+              <div class="container-parte-final-postulado-5">
+                <img class="desktop-hide tablet-hide grafico-postulado" src="assets/Parte 2/grafico-outras-palavras.svg">
+                <div class="texto-small-mobile-final-postulados desktop-hide tablet-hide">
+                  <img class="atencao-postulado" src="assets/Parte 2/atencao.svg">
+                  <p class="azul-claro"><span class="bold">Em outras palavras:</span><br>
+                  Por um ponto P exterior a uma reta r dada, <span class="bold">existe uma única reta s paralela à reta r.</span></p>
+                </div>
+                <img class="atencao-postulado small-hide mobile-hide" src="assets/Parte 2/atencao.svg">
+                <p class="azul-claro small-hide mobile-hide"><span class="bold">Em outras palavras:</span><br>
+                  Por um ponto P exterior a uma reta r dada, <span class="bold">existe uma única reta s paralela à reta r.</span></p>
+                  <img class="small-hide mobile-hide grafico-postulado" src="assets/Parte 2/grafico-outras-palavras.svg">
+              </div>        
+            </div>
+
+            <button class="seta-direita"></button>
+            
+          </div>
+          <div class="container-botoes-postulado desktop-hide tablet-hide">
+            <button type="button" class="botao-mobile botao-anterior-postulado"> <img src="assets/icones-diversos/seta-esquerda.svg" alt="">ANTERIOR</button>
+            <button type="button" class="botao-mobile botao-proximo-postulado">PRÓXIMO<img src="assets/icones-diversos/seta-direita.svg" alt=""></button>
+          </div>
+          <img src="assets/Divisões/divisao-1.png" class="divisao-zigue-1" alt="Divisão Ziguezague">
+        </div>
+
+        
+
+        <div class="container-pos-postulados">
+          <div class="texto">
+            <p>Muitos matemáticos tentavam provar o postulado das paralelas defendendo que na verdade não era um postulado e sim um teorema.</p>
+            
+            <div class="uma-das-formas">
+              <div class="vertical-divider"></div>
+              <p class="bold">Uma das formas que mais teve resultados foi a tentativa de provar que a <span class="azul highlight-creme">negativa do 5º postulado</span> resultava em um absurdo.</p>
+              
+            </div>
+          </div>
+          <div class="para-saber">
+            <h5 class="bold">Para saber!</h5>
+            <p class="creme">A <span class="bold">prova por absurdo</span> é utilizada quando há duas possibilidades de uma afirmativa que se deseja provar, a afirmativa ou negação da afirmativa.</p>
+            <p class="creme">A estratégia é tentar provar a negativa da afirmação e chegar em um absurdo, logo, indiretamente, <span class="bold">a afirmativa é provada.</span></p>
+            <img src="assets/icones-divisao-creme.svg" id="divisao-formas">
+          </div>
+        </div>
+      </div>
+
+      <div class="parte-2-parte-3-negacoes">
+        <h4 class="bold azul">Para isso, existem duas formas de negar o postulado das paralelas. Veja:</h4>
+        <p class="italic azul">Clique nos itens para vê-los:</p>
+
+               <!-- Tabela Formas de Negar o Postulado Desktop e Tablet -->
+        <div class="container-tabela-negacao small-hide mobile-hide">
+          <div class="header">
+            <button onclick="showSection('postulado'), event" class="tab bold">5º postulado<img src="assets/icones-diversos/seta-creme-baixo.svg"></button>
+            <button onclick="showSection('negacao1'), event" class="tab bold">Negação 1<img src="assets/icones-diversos/seta-creme-baixo.svg"></button>
+            <button onclick="showSection('negacao2'), event" class="tab bold">Negação 2<img src="assets/icones-diversos/seta-creme-baixo.svg"></button>
+        </div>
+        <div class="content">
+          <div class="box-postulado">
+            <div id="postulado" class="section hidden-postulado">
+              <p>Por um ponto P exterior a uma reta r dada, <span class="bold">existe uma única reta s</span> paralela à reta r.</p>
+              <p class="italic">Posta por Euclides.</p>
+            </div>
+          </div>
+          <div class="box-negacao">
+            <div id="negacao1" class="section hidden-postulado">
+              <p>Por um ponto P exterior a uma reta r dada, <span class="bold">existe pelo menos duas retas</span> paralelas à reta r.</p>
+              <p class="italic">Estudada pelos matemáticos Bolyai e Lobachevsky.</p>
+            </div>
+          </div>
+          <div class="box-negacao2">
+            <div id="negacao2" class="section hidden-postulado"><p>Por um ponto P exterior a uma reta r dada, <span class="bold">não existe reta paralela</span> à reta r.</p>
+              <p class="italic">Estudada pelos matemáticos Riemann e Gauss.</p></div>
+          </div>
+        </div>
+        </div>
+
+        <!-- Tabela Formas de Negar o Postulado Small e Mobile -->
+        <div class="container-tabela-negacao-mobile desktop-hide tablet-hide">
+            <button onclick="showSectionNegarMobile('postulado-mobile')" class="tab bold">5º postulado<img src="assets/icones-diversos/seta-creme-baixo.svg"></button>
+            <div class="content hidden-postulado" id="postulado-mobile">
+              <p>Por um ponto P exterior a uma reta r dada, <span class="bold">existe uma única reta s</span> paralela à reta r.</p>
+              <p class="italic">Posta por Euclides.</p>
+            </div>
+
+            <button onclick="showSectionNegarMobile('negacao1-mobile')" class="tab bold">Negação 1<img src="assets/icones-diversos/seta-creme-baixo.svg"></button>
+            <div class="content hidden-postulado" id="negacao1-mobile">
+              <p>Por um ponto P exterior a uma reta r dada, <span class="bold">existe pelo menos duas retas</span> paralelas à reta r.</p>
+              <p class="italic">Estudada pelos matemáticos Bolyai e Lobachevsky.</p>
+            </div>
+
+            <button onclick="showSectionNegarMobile('negacao2-mobile')" class="tab bold">Negação 2<img src="assets/icones-diversos/seta-creme-baixo.svg"></button>
+            <div class="content hidden-postulado" id="negacao2-mobile"><p>Por um ponto P exterior a uma reta r dada, <span class="bold">não existe reta paralela</span> à reta r.</p>
+              <p class="italic">Estudada pelos matemáticos Riemann e Gauss.</p></div>
+        </div>
+
+      </div>
+
+      <div class="parte-2-parte-4-resultados">
+        <div class="triangulo-creme"></div>
+        <p class="creme">Surpreendentemente, ao invés de chegar em absurdos, essa lógica de demonstração, assumindo a veracidade da negação 1 e da negação 2, obteve <span class="bold">resultados consistentes</span> e que <span class="bold highlight-preto">em nada contradiziam os outros axiomas e postulados básicos de Euclides.</span> </p>
+        <h4 class="bold creme">Veja alguns desses resultados:</h4>
+        <p class="italic creme clique-nos">Clique nos itens para vê-los:</p>
+
+        <div class="container-geral-resultados small-hide mobile-hide">
+
+          <div class="container-botoes-resultados">
+            <button onclick="showSection2('caixa-texto-unica-paralela'), event" class="tab bold">Uma única<br>paralela<img src="assets/icones-diversos/seta-direita-creme-resultados.svg"></button>
+            <button onclick="showSection2('caixa-texto-duas-paralelas'), event" class="tab bold">Pelo menos<br>duas paralelas<img src="assets/icones-diversos/seta-direita-creme-resultados.svg"></button>
+            <button onclick="showSection2('caixa-texto-nenhuma-paralela'), event" class="tab bold">Não existem<br>paralelas<img src="assets/icones-diversos/seta-direita-creme-resultados.svg"></button>
+          </div>
+
+          <div class="container-textos-resultados">
+            <div class="box-1">
+              <div id="caixa-texto-unica-paralela" class="hidden-resultados">
+                <p>Soma dos ângulos internos de um triângulo <span class="bold azul">igual a 180º</span></p>
+                <p>Soma dos ângulos de um quadrilátero <span class="bold azul">igual a 360º</span></p>
+                <p>Curvatura <span class="bold azul">igual a 0</span></p>
+              </div>
+            </div>
+            <div class="box-2">
+              <div id="caixa-texto-duas-paralelas" class="hidden-resultados">
+                <p>Soma dos ângulos internos de um triângulo <span class="bold azul">menor que 180º</span></p>
+                <p>Soma dos ângulos de um quadrilátero <span class="bold azul">menor que 360º</span></p>
+                <p>Curvatura <span class="bold azul">menor que 0</span</p>
+              </div>
+            </div>
+            <div class="box-3">
+              <div id="caixa-texto-nenhuma-paralela" class="hidden-resultados">
+                <p>Soma dos ângulos internos de um triângulo <span class="bold azul">maior que 180º</span></p>
+                <p>Soma dos ângulos de um quadrilátero <span class="bold azul">maior que 360º</span></p>
+                <p>Curvatura <span class="bold azul">maior que 0</span></p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="container-tabela-resultados-mobile desktop-hide tablet-hide">
+          <div class="header">
+            <button onclick="showSection3('unica-paralela-mobile', event)" class="tab bold">Uma única<br>paralela<img src="assets/icones-diversos/seta-creme-baixo.svg"></button>
+            <button onclick="showSection3('duas-paralelas-mobile', event)" class="tab bold">Pelo menos<br>duas paralelas<img src="assets/icones-diversos/seta-creme-baixo.svg"></button>
+            <button onclick="showSection3('nenhuma-paralela-mobile', event)" class="tab bold">Não existem<br>paralelas<img src="assets/icones-diversos/seta-creme-baixo.svg"></button>
+        </div>
+
+        <div class="content">
+          <div class="box-4">
+            <div id="unica-paralela-mobile" class="section hidden-resultados-mobile">
+              <p>Soma dos ângulos internos de um triângulo <span class="bold azul">igual a 180º</span></p>
+              <p>Soma dos ângulos de um quadrilátero <span class="bold azul">igual a 360º</span></p>
+              <p>Curvatura <span class="bold azul">igual a 0</span></p>
+            </div>
+          </div>
+          <div class="box-5">
+            <div id="duas-paralelas-mobile" class="section hidden-resultados-mobile">
+              <p>Soma dos ângulos internos de um triângulo <span class="bold azul">menor que 180º</span></p>
+              <p>Soma dos ângulos de um quadrilátero <span class="bold azul">menor que 360º</span></p>
+              <p>Curvatura <span class="bold azul">menor que 0</span</p>
+            </div>
+          </div>
+          <div class="box-6">
+            <div id="nenhuma-paralela-mobile" class="section hidden-resultados-mobile">
+              <p>Soma dos ângulos internos de um triângulo <span class="bold azul">maior que 180º</span></p>
+              <p>Soma dos ângulos de um quadrilátero <span class="bold azul">maior que 360º</span></p>
+              <p>Curvatura <span class="bold azul">maior que 0</span></p>
+            </div>
+          </div>
+        </div>
+        </div>
+
+        <img src="assets/Divisões/divisao-1.png" class="divisao-zigue-1" alt="Divisão Ziguezague">
+
+        <div class="container-final-resultados">
+          <div class="container-1">
+            <img src="assets/Parte 2/resultados.svg" class="resultados-ilustra">
+            <div class="nao-foi-possivel">
+              <div class="vertical-divider mobile-hide small-hide"></div>
+              <p class="creme"><span class="bold highlight-creme azul">Não foi possível provar o 5º postulado.</span><br> Ao invés disso, foi proposto que as novas formulações (negativa 1 e negativa 2) eram também válidas, e a partir dessa premissa surgiu o desenvolvimento de outras geometrias tão consistentes quanto a geometria euclidiana, as <span class="bold">geometrias não euclidianas.</span></p>
+              <div class="horizontal-divider desktop-hide tablet-hide"></div>
+            </div>
+          </div>
+
+            <div class="para-saber-resultados">
+                <h5 class="bold preto">Para saber!</h5>
+                <p><span class="bold">Curvatura</span><br>
+                  Imagine uma superfície que está totalmente contida em um plano, essa seria uma <span class="bold">superfície de curvatura igual a 0</span></p>
+                  <p>Curvaturas maiores ou menores que zero indicam
+                    que a superfície tem <span class="bold">“elevação acima ou abaixo” do plano,</span> podendo ser, por exemplo, côncava ou convexa. Essa é uma forma informal de visualizar a ideia.</p>
+              <img src="assets/icones-divisao-preto.svg" id="divisao-formas">
+            </div>
+
+        </div>
+      </div>
+
+      <div class="parte-2-parte-5-final">
+        <div class="blue-triangle"></div>
+          <img src="assets/Parte 2/graficos-curvatura.png" class="graficos-curvatura small-hide mobile-hide">
+          <img src="assets/Parte 2/graficos-curvatura-1.png" class="graficos-curvatura-mobile desktop-hide tablet-hide">
+          <div class="horizontal-divider-curvatura desktop-hide tablet-hide"></div>
+          <img src="assets/Parte 2/graficos-curvatura-2.png" class="graficos-curvatura-mobile desktop-hide tablet-hide">
+          <div class="horizontal-divider-curvatura desktop-hide tablet-hide"></div>
+          <img src="assets/Parte 2/graficos-curvatura-3.png" class="graficos-curvatura-mobile desktop-hide tablet-hide">
+          <div class="container">
+            <img src="assets/Parte 2/seta-esquerda.svg" class="mobile-hide small-hide seta-esquerda-superficie">
+            <img src="assets/Parte 2/seta-baixo.svg" class="seta-baixo-mobile desktop-hide tablet-hide">
+            <h4 class="bold">A validade do quinto postulado na verdade depende da <span class="azul">superfície geométrica</span> que está sendo considerada.</h4>
+            <img src="assets/Parte 2/seta-direita.svg" class="mobile-hide small-hide seta-direita-superficie">
+          </div>
+      </div>
+
+</section>
+
+<!-- Parte 3 --> 
+<section id="geometrias">
+      <div class="banner banner-parte-2-parte-3">
+        <img src="assets/Parte 3/banner-geometrias.jpg" alt="Banner">
+      </div>
+
+    
+      <div class="parte-3-geometrias">
+        <div class="titulo-parte-3"><h2>GEOMETRIAS <span class="azul-claro">NÃO EUCLIDIANAS</span></h2><img src="assets/Parte 3/icone-titulo-parte-3.png"></div>
+        <h5 class="azul-claro">Veja os principais exemplos de <span class="bold">geometrias não euclidianas:</span></h5>
+        <img src="assets/Parte 3/tipos-geometrias.png" class="tipos-geometrias" alt="Imagem da Esquerda: Imagem de uma superfície que aparenta uma sela de cavalo. Para visualizar esse formato, imagine um cobertor de formato quadrado, agora com as mãos você irá erguer o cobertor por duas bordas opostas, a curvatura do cobertor é a superfície hiperbólica. Nela há duas retas paralelas a uma terceira reta. Imagem da Direita: Imagem de uma superfície esférica, aparenta uma bola de futebol. Nela há duas circunferências máximas (de maior raio) traçadas, elas se interceptam em dois pontos.">
+        <img src="assets/Divisões/divisao-1.png" class="divisao-zigue-1" alt="Divisão Ziguezague">
+      </div>
+    
+
+      <div class="parte-3-parte-1-hiperbolica">
+        <img src="assets/Parte 3/geometria-hiperbolica/banner-hiperbolica.png" class="banner-hiperbolica">
+        <div class="container-texto">
+          <div class="geometria-hiperbolica"><div class="vertical-divider"></div><h2 class="bold">Geometria<br>Hiperbólica</h2></div>
+          <p>A geometria hiperbólica é centrada em uma superfície de <span class="bold">curvatura negativa</span>, a “sela de cavalo”. Veja abaixo:</p>
+        </div>
+        <div id="geogebra-hiperbolica">
+            <script>
+              var params1 = {
+                  "material_id": "e2nzpqe3", 
+                  "showToolBar": true,
+                  "showAlgebraInput": true,
+                  "showMenuBar": true,
+              };
+          
+              var ggbApplet1 = new GGBApplet(params1, true);
+          
+              window.addEventListener("load", function() {
+                  ggbApplet1.inject('geogebra-hiperbolica');
+              });
+          </script>
+        </div>
+        <img src="assets/Divisões/divisao-1.png" class="divisao-zigue-1 divisao-zigue-1-pontos" alt="Divisão Ziguezague">
+        <p class="bold">Veja alguns pontos em relação à geometria hiperbólica:</p>
+
+        <div class="dots-container-2">
+          <span class="dot-2"></span>
+          <span class="dot-2"></span>
+          <span class="dot-2"></span>
+        </div>
+
+          <!-- Tabela Pontos Desktop e Tablet -->
+        <div class="container-pontos-hiperbolico container-ponto-1 small-hide mobile-hide">
+          <div class="image-wrapper">
+          <img src="assets/Parte 3/geometria-hiperbolica/1-disco.jpg" alt="Imagem de uma circunferência. No interior dela há um arco de circunferência r e infinitos arcos de circunferência que passam por um ponto e são paralelas a r.">
+        </div>
+          <div class="container-texto-pontos">
+            <p class="azul-claro">Um modelo de representação dessa geometria é o <span class="bold">disco de Poincaré,</span> proposta pelo matemático Henri Poincaré. Nele o plano é limitado por uma circunferência.</p>
+            <p class="azul-claro">A imagem ao lado representa o <span class="bold">postulado das paralelas</span> nessa geometria.</p>
+            <img src="assets/Divisões/divisao-1.png" class="divisao-zigue-1" alt="Divisão Ziguezague">
+          </div>
+        </div>
+
+        <div class="container-pontos-hiperbolico container-ponto-2 small-hide mobile-hide">
+          <div class="image-wrapper sela">
+          <img src="assets/Parte 3/geometria-hiperbolica/2-sela.jpg" alt="Imagem de uma superfície que aparenta uma sela de cavalo. Para visualizar esse formato, imagine um cobertor de formato quadrado, agora com as mãos você irá erguer o cobertor por duas bordas opostas, a curvatura do cobertor é a superfície hiperbólica. Nela há um triângulo desenhado em suas arestas, que possuem curvatura concava para o lado de dentro do triângulo.">
+        </div>
+          <div class="container-texto-pontos">
+            <p class="azul-claro">Esta imagem representa um triângulo nessa geometria, cuja soma dos ângulos internos é <span class="bold">menor que 180º.</span></p>
+            <img src="assets/Divisões/divisao-1.png" class="divisao-zigue-1" alt="Divisão Ziguezague">
+          </div>
+        </div>
+          
+        <div class="container-pontos-hiperbolico container-ponto-3 small-hide mobile-hide">
+          <div class="image-wrapper">
+          <img src="assets/Parte 3/geometria-hiperbolica/3-escher.jpg" alt="Imagem de uma xilogravura de formato circular. Nela há um mosaico de desenho de peixes que se preenchem sem deixar espaço entre eles, os peixes cobrem todo o círculo. Conforme o desenho dos peixes se aproxima da borda do círculo, eles ficam cada vez menores.">
+        </div>
+          <div class="container-texto-pontos">
+            <p class="azul-claro">Na imagem ao lado há uma aplicação da geometria hipérbolica em uma gravura feita pelo artista gráfico <span class="bold">Mauritius C. Escher,</span> que utilizou o disco de Poincaré para expressar sua arte.</p>
+            <p class="azul-claro">As gravuras mostram como nós vemos o mundo hiperbólico desses peixes. Repare que quando um peixe se afasta do centro do disco, <span class="bold">vemos seu tamanho encolher à medida que se aproxima do círculo limite.</span></p>
+            <img src="assets/Divisões/divisao-1.png" class="divisao-zigue-1" alt="Divisão Ziguezague">
+          </div>
+        </div>
+
+        <div class="container-botoes-pontos small-hide mobile-hide">
+          <button type="button" class="botao-anterior-ponto"> <img src="assets/icones-diversos/seta-esquerda-preta.svg" alt="">ANTERIOR</button>
+          <button type="button" class="botao-proximo-ponto">PRÓXIMO<img src="assets/icones-diversos/seta-direita-preta.svg" alt=""></button>
+        </div>
+
+         <!-- Tabela Pontos Hiperbólica Small e Mobile -->
+        <div class="container-geral-pontos-hiperbolico-mobile desktop-hide tablet-hide">
+         <div class="container-pontos-hiperbolico-mobile container-ponto-mobile-1 desktop-hide tablet-hide">
+          <div class="image-wrapper-mobile">
+            <img src="assets/Parte 3/geometria-hiperbolica/1-disco.jpg" alt="Imagem de uma circunferência. No interior dela há um arco de circunferência r e infinitos arcos de circunferência que passam por um ponto e são paralelas a r.">
+          </div>
+          <div class="container-texto-pontos-mobile">
+            <p class="azul-claro">Um modelo de representação dessa geometria é o <span class="bold">disco de Poincaré,</span> proposta pelo matemático Henri Poincaré. Nele o plano é limitado por uma circunferência.</p>
+            <p class="azul-claro">A imagem acima representa o <span class="bold">postulado das paralelas</span> nessa geometria.</p>
+            <img src="assets/Divisões/divisao-1.png" class="divisao-zigue-1" alt="Divisão Ziguezague">
+          </div>
+        </div>
+
+        <div class="container-pontos-hiperbolico-mobile container-ponto-mobile-2 desktop-hide tablet-hide">
+          <div class="image-wrapper-mobile">
+            <img src="assets/Parte 3/geometria-hiperbolica/2-sela.jpg" alt="Imagem de uma superfície que aparenta uma sela de cavalo. Para visualizar esse formato, imagine um cobertor de formato quadrado, agora com as mãos você irá erguer o cobertor por duas bordas opostas, a curvatura do cobertor é a superfície hiperbólica. Nela há um triângulo desenhado em suas arestas, que possuem curvatura concava para o lado de dentro do triângulo.">
+          </div>
+          <div class="container-texto-pontos-mobile">
+            <p class="azul-claro">Esta imagem representa um triângulo nessa geometria, cuja soma dos ângulos internos é <span class="bold">menor que 180º.</span></p>
+            <img src="assets/Divisões/divisao-1.png" class="divisao-zigue-1" alt="Divisão Ziguezague">
+          </div>
+        </div>
+
+        <div class="container-pontos-hiperbolico-mobile container-ponto-mobile-3 desktop-hide tablet-hide">
+          <div class="image-wrapper-mobile">
+            <img src="assets/Parte 3/geometria-hiperbolica/3-escher.jpg" alt="Imagem de uma xilogravura de formato circular. Nela há um mosaico de desenho de peixes que se preenchem sem deixar espaço entre eles, os peixes cobrem todo o círculo. Conforme o desenho dos peixes se aproxima da borda do círculo, eles ficam cada vez menores.">
+          </div>
+          <div class="container-texto-pontos-mobile">
+            <p class="azul-claro">Na imagem acima há uma aplicação da geometria hipérbolica em uma gravura feita pelo artista gráfico <span class="bold">Mauritius C. Escher,</span> que utilizou o disco de Poincaré para expressar sua arte.</p>
+            <p class="azul-claro">As gravuras mostram como nós vemos o mundo hiperbólico desses peixes. Repare que quando um peixe se afasta do centro do disco, <span class="bold">vemos seu tamanho encolher à medida que se aproxima do círculo limite.</span></p>
+            <img src="assets/Divisões/divisao-1.png" class="divisao-zigue-1" alt="Divisão Ziguezague">
+          </div>
+        </div>
+
+        <div class="container-botoes-pontos-mobile desktop-hide tablet-hide">
+          <button type="button" class="botao-anterior-ponto-mobile"> <img src="assets/icones-diversos/seta-esquerda-preta.svg" alt="">ANTERIOR</button>
+          <button type="button" class="botao-proximo-ponto-mobile">PRÓXIMO<img src="assets/icones-diversos/seta-direita-preta.svg" alt=""></button>
+        </div>
+      </div>
+    </div>
+
+    <div class="parte-3-parte-2-eliptica">
+      <img src="assets/Parte 3/geometria-eliptica/banner-eliptica.png" class="banner-eliptica">
+      <div class="container-texto">
+        <div class="geometria-eliptica"><div class="vertical-divider"></div><h2 class="azul-claro bold">Geometria<br>Elíptica</h2></div>
+        <p class="azul-claro">A geometria elíptica é centrada em uma superfície de <span class="bold">curvatura positiva.</span></p>
+      </div>
+      <img src="assets/Divisões/divisao-1.png" class="divisao-zigue-1 divisao-zigue-charada" alt="Divisão Ziguezague">
+      <p class="bold azul-claro">Antes de prosseguir, pense na seguinte charada:</p>
+
+      <div class="container-header-charada">
+        <img src="assets/Parte 3/geometria-eliptica/charada.png" class="desktop-hide tablet-hide" alt="Ilustração retangular de um pequeno circuito. Há um X que marca o ponto de partida, a partir de X há um caminho tracejado e uma seta apontada para baixo com uma indicação Sul. Em dado ponto, o tracejado segue o caminho de uma seta apontada para a direita com a indicação Leste. Por último, o caminho tracejado segue uma seta apontada para cima com a indicação Norte até chegar em um ponto diferente do de partida.">
+        <p>Partindo de um certo ponto da terra, um caçador andou 10 quilômetros para o sul, 10 quilômetros para o leste e 10 quilômetros para o norte, voltando ao ponto de partida. Ali encontrou um urso. <span class="bold">De que cor era esse urso?</span></p>
+        <img src="assets/Parte 3/geometria-eliptica/charada.png" class="mobile-hide small-hide" alt="Ilustração retangular de um pequeno circuito. Há um X que marca o ponto de partida, a partir de X há um caminho tracejado e uma seta apontada para baixo com uma indicação Sul. Em dado ponto, o tracejado segue o caminho de uma seta apontada para a direita com a indicação Leste. Por último, o caminho tracejado segue uma seta apontada para cima com a indicação Norte até chegar em um ponto diferente do de partida.">
+      </div>
+
+      <button class="botao-charada" onclick="showSectionCharada()"><img src="assets/icones-diversos/seta-preta-baixo.svg"><span class="bold">SOLUÇÃO</span></button>
+
+      <div class="container-charada hidden-charada">
+        <img src="assets/Parte 3/geometria-eliptica/solucao-charada.png" class="desktop-hide tablet-hide" alt="Ilustração do planeta Terra com um circuito traçado. Iniciando do polo Norte, sobre o globo terrestre, há um caminho tracejado e uma seta apontada para baixo com uma indicação Sul. Em dado ponto, o tracejado segue o caminho de uma seta apontada para a direita com a indicação Leste. Por último, o caminho tracejado segue uma seta apontada para cima com a indicação Norte, chegando novamente no polo Norte.">
+        <div class="container-1">
+          <div class="container-1a">
+            <p class="preto">Essa charada é intrigante porque pensamos muito em uma geometria no plano!</p>
+            <p class="preto">O caçador anda em três direções e ao final chega no mesmo ponto de partida, onde encontra um urso. Isso é possível porque <span class="bold">a terra não é plana, é próxima de uma esfera,</span> logo o trajeto percorrido parte do polo Norte</p>
+            <p class="azul-claro bold">Portanto, o urso é branco, pois é um urso-polar!</p>
+            <p class="italic tablet-hide">Observação: A caminhada para Leste não poderia ser em linha reta, mas sim mantendo uma trajetória de latitude constante.</p>
+          </div>
+          <img src="assets/Parte 3/geometria-eliptica/solucao-charada.png" class="small-hide mobile-hide" alt="Ilustração do planeta Terra com um circuito traçado. Iniciando do polo Norte, sobre o globo terrestre, há um caminho tracejado e uma seta apontada para baixo com uma indicação Sul. Em dado ponto, o tracejado segue o caminho de uma seta apontada para a direita com a indicação Leste. Por último, o caminho tracejado segue uma seta apontada para cima com a indicação Norte, chegando novamente no polo Norte.">
+        </div>
+        <p class="italic desktop-hide small-hide mobile-hide">Observação: A caminhada para Leste não poderia ser em linha reta, mas sim mantendo uma trajetória de latitude constante.</p>
+      </div>
+
+        <img src="assets/Divisões/divisao-1.png" class="divisao-zigue-1 divisao-zigue-charada" alt="Divisão Ziguezague">
+        <p class="azul-claro se-houvesse-pensado">Se houvesse pensado na geometria elíptica, também conhecida como “geometria esférica”, desde o início da charada, seria bem mais fácil pensar em uma solução. Pois bem, <span class="bold">a geometria elíptica é centrada em um plano esférico.</span></p>
+        <div id="geogebra-eliptica">
+          <script>
+            var params2 = {
+                "material_id": "ruwrjtwy", 
+                "showToolBar": true,
+                "showAlgebraInput": true,
+                "showMenuBar": true,
+            };
+        
+            var ggbApplet2 = new GGBApplet(params2, true);
+        
+            window.addEventListener("load", function() {
+                ggbApplet2.inject('geogebra-eliptica');
+            });
+        </script>
+      </div>
+      <p class="azul-claro bold">Veja alguns pontos em relação à geometria hipérbolica:</p>
+
+      <div class="dots-container-3">
+        <span class="dot-3"></span>
+        <span class="dot-3"></span>
+        <span class="dot-3"></span>
+        <span class="dot-3"></span>
+      </div>
+
+      <!-- Tabela Pontos Elíptica Desktop e Tablet -->
+      <div class="container-pontos-eliptica container-ponto-1 small-hide mobile-hide">
+        <div class="image-wrapper">
+        <img src="assets/Parte 3/geometria-eliptica/1-postulado-das-paralelas.jpg" alt="Imagem de uma superfície esférica, aparenta uma bola de futebol. Nela há duas circunferências máximas (de maior raio) traçadas, elas se interceptam em dois pontos.">
+      </div>
+        <div class="container-texto-pontos">
+          <p class="azul-claro">A imagem ao lado representa o <span class="bold">postulado das paralelas</span> (circunferências máximas) nessa geometria.</p>
+          <img src="assets/Divisões/divisao-3.png" class="divisao-zigue-1" alt="Divisão Ziguezague">
+        </div>
+      </div>
+
+      <div class="container-pontos-eliptica container-ponto-2 small-hide mobile-hide">
+        <div class="image-wrapper">
+        <img src="assets/Parte 3/geometria-eliptica/2-triangulo-nessa-geometria.jpg" alt="Imagem de uma superfície esférica, aparenta uma bola de futebol. Nela há um triângulo desenhado em suas arestas, que possuem curvatura convexa para o lado de dentro do triângulo.">
+      </div>
+        <div class="container-texto-pontos">
+          <p class="azul-claro">A imagem ao lado representa um triângulo nessa geometria, cuja <span class="bold">soma dos ângulos internos é maior que 180º.</span></p>
+          <img src="assets/Divisões/divisao-3.png" class="divisao-zigue-1" alt="Divisão Ziguezague">
+        </div>
+      </div>
+        
+      <div class="container-pontos-eliptica container-ponto-3 small-hide mobile-hide">
+        <div class="image-wrapper">
+        <img src="assets/Parte 3/geometria-eliptica/3-terra.jpg" alt="Imagem do globo terrestre, nele há a ilustração de rotas de aviões indo de um ponto a outro, tais rotas são definidas por arcos de circunferência que saem do globo terrestre.">
+      </div>
+        <div class="container-texto-pontos">
+          <p class="azul-claro">A geometria elíptica tem diversas aplicações, por exemplo na definição de <span class="bold">trajetórias de navegações marítimas, rota de aviões, aplicações na astrofísica etc.</span></p>
+          <p class="azul-claro">Pense na rota dos aviões, ao traçar a menor trajetória entre dois pontos, tem-se um segmento de <span class="bold">círculo máximo, e não uma reta euclidiana.</span></p>
+          <img src="assets/Divisões/divisao-3.png" class="divisao-zigue-1" alt="Divisão Ziguezague">
+        </div>
+      </div>
+
+      <div class="container-pontos-eliptica container-ponto-4 small-hide mobile-hide">
+        <div class="image-wrapper">
+        <img src="assets/Parte 3/geometria-eliptica/4-fundiarias.jpg" alt="Imagem de uma superfície esférica, aparenta uma bola de futebol. A esfera está definida em um plano x, y, z. Um ponto P da superfície esférica está destacado com coordenadas (x, y, z) e distância r da origem da esfera.">
+      </div>
+        <div class="container-texto-pontos">
+          <p class="azul-claro">As regularizações fundiárias, que hoje em dia exigem o georreferenciamento dos imóveis rurais, amarram a matrícula dos imóveis a um <span class="bold">sistema de referência geocêntrico oficial.</span></p>
+          <p class="azul-claro">No Brasil há o Sirgas 2000, com definição geométrica precisa e bem ancorada com um <span class="bold">elipsoide, para obtenção de coordenadas geográficas.</span></p>
+          <img src="assets/Divisões/divisao-3.png" class="divisao-zigue-1" alt="Divisão Ziguezague">
+        </div>
+      </div>
+
+      <div class="container-botoes-pontos-eliptica small-hide mobile-hide">
+        <button type="button" class="botao-anterior-ponto"> <img src="assets/icones-diversos/seta-esquerda-azul-claro.svg" alt="">ANTERIOR</button>
+        <button type="button" class="botao-proximo-ponto">PRÓXIMO<img src="assets/icones-diversos/seta-direita-azul-claro.svg" alt=""></button>
+      </div>
+
+      <!-- Tabela Pontos Elíptica Small e Mobile -->
+      <div class="container-geral-pontos-eliptica-mobile desktop-hide tablet-hide">
+        <div class="container-pontos-eliptica-mobile container-ponto-eliptica-mobile-1 desktop-hide tablet-hide">
+         <div class="image-wrapper-mobile">
+          <img src="assets/Parte 3/geometria-eliptica/1-postulado-das-paralelas-mobile.jpg" alt="Imagem de uma superfície esférica, aparenta uma bola de futebol. Nela há duas circunferências máximas (de maior raio) traçadas, elas se interceptam em dois pontos.">
+         </div>
+         <div class="container-texto-pontos-eliptica-mobile">
+          <p class="azul-claro">A imagem acima representa o <span class="bold">postulado das paralelas</span> (circunferências máximas) nessa geometria.</p> 
+          <img src="assets/Divisões/divisao-3.png" class="divisao-zigue-1" alt="Divisão Ziguezague">
+         </div>
+       </div>
+
+       <div class="container-pontos-eliptica-mobile container-ponto-eliptica-mobile-2 desktop-hide tablet-hide">
+         <div class="image-wrapper-mobile">
+          <img src="assets/Parte 3/geometria-eliptica/2-triangulo-nessa-geometria-mobile.jpg" alt="Imagem de uma superfície esférica, aparenta uma bola de futebol. Nela há um triângulo desenhado em suas arestas, que possuem curvatura convexa para o lado de dentro do triângulo.">
+         </div>
+         <div class="container-texto-pontos-eliptica-mobile">
+          <p class="azul-claro">A imagem acima representa um triângulo nessa geometria, cuja <span class="bold">soma dos ângulos internos é maior que 180º.</span></p>
+          <img src="assets/Divisões/divisao-3.png" class="divisao-zigue-1" alt="Divisão Ziguezague">
+         </div>
+       </div>
+
+       <div class="container-pontos-eliptica-mobile container-ponto-eliptica-mobile-3 desktop-hide tablet-hide">
+         <div class="image-wrapper-mobile">
+          <img src="assets/Parte 3/geometria-eliptica/3-terra-mobile.jpg" alt="Imagem do globo terrestre, nele há a ilustração de rotas de aviões indo de um ponto a outro, tais rotas são definidas por arcos de circunferência que saem do globo terrestre.">
+         </div>
+         <div class="container-texto-pontos-eliptica-mobile">
+          <p class="azul-claro">A geometria elíptica tem diversas aplicações, por exemplo na definição de <span class="bold">trajetórias de navegações marítimas, rota de aviões, aplicações na astrofísica etc.</span></p>
+          <p class="azul-claro">Pense na rota dos aviões, ao traçar a menor trajetória entre dois pontos, tem-se um segmento de <span class="bold">círculo máximo, e não uma reta euclidiana.</span></p>
+          <img src="assets/Divisões/divisao-3.png" class="divisao-zigue-1" alt="Divisão Ziguezague">
+        </div>
+       </div>
+
+       <div class="container-pontos-eliptica-mobile container-ponto-eliptica-mobile-4 desktop-hide tablet-hide">
+        <div class="image-wrapper-mobile">
+          <img src="assets/Parte 3/geometria-eliptica/4-fundiarias-mobile.jpg" alt="Imagem de uma superfície esférica, aparenta uma bola de futebol. A esfera está definida em um plano x, y, z. Um ponto P da superfície esférica está destacado com coordenadas (x, y, z) e distância r da origem da esfera.">
+        </div>
+        <div class="container-texto-pontos-eliptica-mobile">
+          <p class="azul-claro">As regularizações fundiárias, que hoje em dia exigem o georreferenciamento dos imóveis rurais, amarram a matrícula dos imóveis a um <span class="bold">sistema de referência geocêntrico oficial.</span></p>
+          <p class="azul-claro">No Brasil há o Sirgas 2000, com definição geométrica precisa e bem ancorada com um <span class="bold">elipsoide, para obtenção de coordenadas geográficas.</span></p>
+          <img src="assets/Divisões/divisao-3.png" class="divisao-zigue-1" alt="Divisão Ziguezague">
+        </div>
+      </div>
+
+       <div class="container-botoes-pontos-eliptica-mobile desktop-hide tablet-hide">
+         <button type="button" class="botao-anterior-ponto-mobile"> <img src="assets/icones-diversos/seta-esquerda-azul-claro.svg" alt="">ANTERIOR</button>
+         <button type="button" class="botao-proximo-ponto-mobile">PRÓXIMO<img src="assets/icones-diversos/seta-direita-azul-claro.svg" alt=""></button>
+       </div>
+     </div>
+
+    </div>
+
+    </section>
+<!-- Parte 4 --> 
+<section id="conclusao">
+    <div class="banner banner-conclusao">
+      <img src="assets/Parte 4 - Conclusão/banner-conclusao.jpg" alt="Banner">
+    </div>
+    <div class="parte-4-conclusao">
+      
+      <div class="titulo-parte-4"><h2>CONCLUSÃO</h2><img src="assets/Parte 4 - Conclusão//icone-titulo-parte-4.png"></div>
+      <p class="creme">A descoberta da geometria não euclidiana abriu portas para reflexões, afinal, <span class="bold">existem outras formas de ver o mundo que não a de Euclides.</span></p>
+      <p class="creme">Atualmente, sabe-se que há <span class="bold highlight-azul">infinitas possibilidades de geometrias</span> com quantas dimensões se queira, também há pesquisas complexas ativas que envolvem o tema e que buscam dimensionar tudo à volta, logo, essa história não termina aqui.</p>
+      <img src="assets/Divisões/divisao-1.png" class="divisao-zigue-1" alt="Divisão Ziguezague">
+      <button onclick="showSectionReferencias()"><img src="assets/icones-diversos/seta-preta-baixo.svg">Referências</button>
+      <div class="container-referencias hidden-referencias">
+        <p>[1] ALENCAR, M. E. G. de. <span class="bold">Apostilas sobre as geometrias não-euclidianas.</span> Universidade Federal do Ceará - Seara da Ciência, c2024. Disponível em: <a href="https://seara.ufc.br/pt/producoes/nossas-producoes-e-colaboracoes/secoes-especiais-de-ciencia-e-tecnologia/apostilas-eletronicas-da-d-fifi/apostilas-sobre-as-geometrias-nao-euclidianas/">https://seara.ufc.br/pt/producoes/nossas-producoes-e-colaboracoes/secoes-especiais-de-ciencia-e-tecnologia/apostilas-eletronicas-da-d-fifi/apostilas-sobre-as-geometrias-nao-euclidianas/</a>. Acesso em: 29 jun. 2024.</p>
+        <p>[2] COUTINHO, L. <span class="bold">Convite às geometrias não euclidianas.</span> Rio de Janeiro: Interciência, 2018.</p>
+        <p>[3] <span class="bold">GEOMETRIAS não euclidianas.</span> Produção: Cláudio Possani. [S. I.: s. n.], 2022. Disponível em: <a href="https://youtu.be/FkFAIkKw7so?si=yHNSp3S_Q9PXd8za">https://youtu.be/FkFAIkKw7so?si=yHNSp3S_Q9PXd8za</a>. Acesso em: 28 jun. 2024.</p>
+        <p>[4] <span class="bold">MATEMÁTICA - Aula 23 - Geometrias não Euclidianas - Parte 1.</span> São Paulo: Univesp, 2014. Disponível em: <a href="https://youtu.be/rMUIzmZsYuM?si=ADxNbBoVJg50hRFi">https://youtu.be/rMUIzmZsYuM?si=ADxNbBoVJg50hRFi</a>. Acesso em: 28 jun. 2024.</p>
+        <p>[5] <span class="bold">O QUE é geometria não euclidiana? - História da geometria.</span> Produção: Daniel Nunes. [S. I.: s. n.], 2021. Disponível em: <a href="https://youtu.be/KTaPZq_SUVo?si=SBpu8dRzysRZxV-X">https://youtu.be/KTaPZq_SUVo?si=SBpu8dRzysRZxV-X</a>. Acesso em: 28 jun. 2024.</p>
+        <p>[6] VOGADO, G. E. R. et al. <span class="bold">A geometria hiperbólica e o reflexo de sua utilização para alunos do ensino médio.</span> Revista Científica Multidisciplinar Núcleo do Conhecimento, [S. I.], p. 99-118, 16 set. 2020. Disponível em: <a href="http://dx.doi.org/10.32749/nucleodoconhecimento.com.br/educacao/geometria-hiperbolica">http://dx.doi.org/10.32749/nucleodoconhecimento.com.br/educacao/geometria-hiperbolica</a>. Acesso em: 28 jun. 2024.</p>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- RODAPÉ -->
+  <!--//////////////////////////////////////////////////////
+  Classes prontas p/ footer (podem ser combinadas):
+  padrão => texto e contornos em cinza
+  class = "black" => texto e contornos em preto
+  class = "negativo" => texto e contornos em branco, sobre fundo escuro
+  class = "transparente" => fundo transparente (necessário ajustar cor dos ícones de compartilhamento nos círculos, para bater com a cor de fundo)
+  /////////////////////////////////////////////////////////-->
+  <!-- <footer class="black"> -->
+  <!-- <footer class="negativo"> -->
+  <!-- <footer class="transparente"> -->
+  <!-- <footer class="transparente black"> -->
+  <!-- <footer class="transparente negativo"> -->
+  <footer>
+    <div class="container d-flex justify-content-between">
+
+      <div class="cred-rea">
+        <!-- Comente em caso de adaptação do REA -->
+          <div>Recurso Educacional Aberto (REA) desenvolvido pela <a href="https://univesp.br/" target="blank">Univesp</a>, disponível sob licença <a href="http://apps.univesp.br/common/license_MIT_2020.txt" target="_blank">MIT</a>.
+          Você pode utilizá-lo, compartilhá-lo e modificá-lo.</div>
+          <div><button class="btn btn-link" data-toggle="modal" data-target="#creditos">Créditos</button></div>
+          <div><a href="#" target="_blank" aria-label="GitHub" style="white-space:nowrap;">GitHub <i class="fab fa-github"></i></a></div>
+          <div>Compartilhe: <div class="sharing"></div></div>
+
+        <!-- Descomente em caso de adaptação do REA -->
+        <!-- <p>
+          <span>Recurso Educacional Aberto (REA) adaptado por SEU NOME.</span>
+          <span><a href="#">Versão original da Univesp</a></span>
+        </p> -->
+      </div>
+
+      <!-- FORMULÁRIOS DE AVALIAÇÃO -->
+      <div class="aval-rea d-flex">
+        <!-- AVALIAR RECURSO -->
+        <!-- Atualizar "Nome+do+Recurso" -->
+        <a class="btn btn-secondary" href="https://forms.office.com/r/kyMT3ZQaFm" target="_blank">Avaliar este recurso</a>
+        <!-- REPORTAR ERRO -->
+        <!-- Atualizar "Nome+do+Recurso" -->
+        <a class="btn btn-secondary" href="https://forms.office.com/r/BU3heRJ9ZP" target="_blank">Reportar erro</a>
+      </div>
+
+    </div>
+  </footer>
+  <!-- Fim do rodapé -->
+
+  <!-- Fim da div .esconder-tela-pequena
+  Utilizar essa div caso o REA não se adapte a todos os formatos de tela -->
+  <!-- </div> -->
+
+  <!-- //////////////////////////////////////////////////////////
+  AVISO =+960px
+  Utilizar caso o REA possua limitações quanto aos tamanhos de tela
+  Caso contrário, deletar
+  ///////////////////////////////////////////////////////////////-->
+  <!-- <div class= "container d-lg-none text-center">
+    <div class="container">
+      <a href="https://univesp.br/" target="_blank">
+        <img src="https://apps.univesp.br/common/logo-univesp-positivo.svg" alt="Logo da Univesp" height="47px" width="135px" class='img-responsive center-block' style="margin-top:4rem">
+      </a>
+    </div>
+    <img src='https://apps.univesp.br/common/aviso-tela.gif' alt="Computador Animado" height="117px" width="160px" class='img-responsive center-block' style="margin-top:3rem">
+    <div style="margin-top:.5rem">
+      <p>
+        <font style=font-family:"Barlow" color="#3b78d1" 'text-center' size="10rem"><b>OPS!</b></font>
+      </p>
+      <p>
+        <font style=font-family:"Verdana" "text-center" size="3rem">Visualize este recurso em um computador, em janela com largura mínima de 992px.</font>
+      </p>
+    </div>
+  </div> -->
+
+  <!-- CRÉDITOS -->
+  <div class="modal fade" id="creditos" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+      <div class="modal-content">
+        <div class="modal-body">
+
+          <h6>Governo do Estado de São Paulo</h6>
+          <p>Secretaria de Ciência, Tecnologia e Inovação (SCTI)</p>
+
+          <h6>UNIVERSIDADE VIRTUAL DO ESTADO DE SÃO PAULO – UNIVESP</h6>
+          <p><span class="funcao">Presidente</span>Marcos Augusto Francisco Borges</p>
+          <p><span class="funcao">Diretora Acadêmica</span>Lubienska Cristina Lucas Jaquiê Ribeiro</p>
+
+          <h6>Equipe</h6>
+          <p><span class="funcao">Coordenação</span>Wesley de Souza Lima</p>
+          <p><span class="funcao">Roteirização e Design Instrucional</span>Raquel Farias dos Santos</p>
+          <p><span class="funcao">Ilustração e Layout</span>Alex Fernandes</p>
+          <p><span class="funcao">Programação</span>Alex Fernandes</p>
+          <p><span class="funcao">Revisão</span>Juliana Nascimento Costa</p>
+          <p><span class="funcao">Colaboração</span>Samuel Almeida Santos de Oliveira e Marcos Rogério de Souza</p>
+
+        </div>
+        <div class="modal-footer">
+          <p>Janeiro/2025</p>
+          <button type="button" class="btn btn-secondary" data-dismiss="modal">Fechar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Arquivos Bootstrap -->
+  <script src="https://code.jquery.com/jquery-3.3.1.min.js" integrity="sha256-FgpCb/KJQlLNfOu91ta32o/NMZxltwRo8QtmkMRdAu8=" crossorigin="anonymous"></script>
+  <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+  <script src="https://apps.univesp.br/common/jquery-ui-touch-punch.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.6/umd/popper.min.js" integrity="sha384-wHAiFfRlMFy6i5SRaxvfOCifBUQy1xHdJ/yoi7FRNXMRBu5WHdZYu1hA6ZOblgut" crossorigin="anonymous"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.2.1/js/bootstrap.min.js" integrity="sha384-B0UglyR+jN6CkvvICOB2joaf5I4l3gm9GU6Hc1og6Ls7i6U/mkkaduKaBhlAXv9k" crossorigin="anonymous"></script>
+
+  <!-- jsSocials -->
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/jquery.jssocials/1.4.0/jssocials.min.js"></script>
+  <script>
+    var share = $(".sharing");
+    var page_title = $(document).attr('title');
+    var page_url = window.location.href;
+    share.jsSocials({
+      shares: [
+        {
+          share: "facebook",
+          logo: "fab fa-facebook-f",
+        },
+        {
+          share: "twitter",
+          logo: "fab fa-twitter",
+        },
+        {
+          share: "whatsapp",
+          logo: "fab fa-whatsapp",
+        },
+      ],
+      url: page_url,
+      text: 'Confira o REA ' + page_title + '.',
+      showLabel: false,
+      showCount: false,
+      shareIn: "popup",
+    });
+  </script>
+
+  <!-- Custom JS -->
+  <script type="text/javascript" src="javascripts/events.js"></script>
+
+  <!-- MathJax. Descomente se for utilizar. Caso contrário, remova. -->
+  <!-- <script type="text/javascript" async src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/MathJax.js?config=TeX-MML-AM_CHTML"></script> -->
+
+  <!-- Analytics. Remova em caso de reutilização do REA -->
+  <script src="https://apps.univesp.br/common/analytics.js"></script>
+
+</body>
+
+</html>
